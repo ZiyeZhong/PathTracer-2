@@ -1,0 +1,1042 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		7DA708DBE3C14ACF90645560 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = F3505C62865644EAA50E0C12 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				34E4EBFFC73941668702D506 /* CMake Rules */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		7F1CC4E487F842CEA1F3967D /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 50F25D12AA864D648173DDA6 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				6F4707FDD85149E7B479F494 /* CMake Rules */,
+			);
+			dependencies = (
+				F89196C188C6424B95FFC2D2 /* PBXTargetDependency */,
+				6EA831F16D3147C590B7A8C7 /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+		9174EAA4F28D44D79C3361AE /* install */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 825E7E8AC7194F8599D395C3 /* Build configuration list for PBXAggregateTarget "install" */;
+			buildPhases = (
+				69332A99291A45EF9B447026 /* CMake PostBuild Rules */,
+			);
+			dependencies = (
+				5075012CA7594E5EB55402F1 /* PBXTargetDependency */,
+			);
+			name = install;
+			productName = install;
+		};
+		CF87BEEE41AC421AA5815073 /* uninstall */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = E59FB23C79FD4FF884362942 /* Build configuration list for PBXAggregateTarget "uninstall" */;
+			buildPhases = (
+				08EF15119CDE4410ABCD9BF2 /* CMake Rules */,
+			);
+			dependencies = (
+				8E283E9E327E4E2E8F5DD38E /* PBXTargetDependency */,
+			);
+			name = uninstall;
+			productName = uninstall;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		0438B376554C49259A5A4267 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */ = {isa = PBXBuildFile; fileRef = 865D6B7EED6649429F804F14 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */; };
+		12064EB5BF6A407CAE490026 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */ = {isa = PBXBuildFile; fileRef = C30670DB088642C1ACFF0C32 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */; };
+		390B3CABC12B47018503804D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */ = {isa = PBXBuildFile; fileRef = 4CBF881B09394472BE439784 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */; };
+		41FAF8C24EDA4BCDBAEC3515 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */ = {isa = PBXBuildFile; fileRef = 07AE1662AA6F4B2D8E4623E9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		482F5362C5544D4A87487CCB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */ = {isa = PBXBuildFile; fileRef = F58138590585481BBD737168 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */; };
+		4A1A08BFED18459F9C1FA37E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */ = {isa = PBXBuildFile; fileRef = D2C00F540845426E94303B8A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */; };
+		5B6D735B8E844AC1818E7981 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */ = {isa = PBXBuildFile; fileRef = 2CAD07866E5649EFA46E54EB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */; };
+		5C2C5E995BC7464E94F9A970 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */ = {isa = PBXBuildFile; fileRef = 2B2EF7ECE18844A08EB8BDDB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */; };
+		5D100159996347C3A123E112 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = B6F952B88E5E417EBE228DA4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */; };
+		6819D78417354F0EA0E68D12 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */ = {isa = PBXBuildFile; fileRef = 01B9ABBD38B84F8085838DD7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		6BDD373087D3444AB8263799 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */ = {isa = PBXBuildFile; fileRef = 3621A17929FF43F5A9B658B4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */; };
+		702ADB22D9B146279952D2CA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */ = {isa = PBXBuildFile; fileRef = CCFB9B52CC7445CFB4F019AE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		8858FCA48FAD41DFA799B21B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */ = {isa = PBXBuildFile; fileRef = 5CCED1299BD94401A322879D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */; };
+		9C19DA45D6C3415693C4179E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */ = {isa = PBXBuildFile; fileRef = 05582A87AB3A46268B18E6D6 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */; };
+		9DCE8E150B1344B3A0A48BF0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */ = {isa = PBXBuildFile; fileRef = 02E45957EE5B4810878F6827 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */; };
+		A2A044D1858E44FAAF9164A5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */ = {isa = PBXBuildFile; fileRef = 72A2B351F3EB41C59F94EE1C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */; };
+		AC96D15F96134CB9ACFA24CD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */ = {isa = PBXBuildFile; fileRef = AD0E98BF3E324C64AEC06965 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */; };
+		C59305313E014358B071ADD0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */ = {isa = PBXBuildFile; fileRef = 98A0F65BFE054AD5B1F003BA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */; };
+		D0CC1E9C44254080A3163992 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */ = {isa = PBXBuildFile; fileRef = F65FA2A6EF2F4765A7D8648F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		D47BDC1BC3524FD788A8D771 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */ = {isa = PBXBuildFile; fileRef = 51F6F320ACD54DED95805372 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */; };
+		D91FECDA98614414A547FB8F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */ = {isa = PBXBuildFile; fileRef = B6F3205FC95F4486A2AEEA31 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */; };
+		DB10429698F24779B66CEF8B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */ = {isa = PBXBuildFile; fileRef = 19725B6322804FA29C725478 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		DB1BABDA189D44E7AF712E53 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */ = {isa = PBXBuildFile; fileRef = 9DD391E1FE254AD883352A91 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */; };
+		DE845C2EDFF341E789C3EFBD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */ = {isa = PBXBuildFile; fileRef = 923863C698B540E9983BB41B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		EC6B792531FF4E4BAAAE9A07 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */ = {isa = PBXBuildFile; fileRef = 22945A638D294E9890ADA5F5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		F24B6383AE4A4D32A61EAC84 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */ = {isa = PBXBuildFile; fileRef = 87CF31E4B2B6498F9166F02C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		F65FD9E3CEC940BFA740426F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */ = {isa = PBXBuildFile; fileRef = E53E682B7C6B4244A9CC21E3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		2EB520C79B3F41A7A3AA0F6E /* MinSizeRel */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = MinSizeRel;
+		};
+		4EE33AA223ED48C387A61444 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		9B158CD1FBA747B49991EB69 /* RelWithDebInfo */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = RelWithDebInfo;
+		};
+		9F4D3B503E004AFEB09CD9BE /* Release */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Release;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		29B02FCD82EA4DE995A47829 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3ED9859501A246BC894A46B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DA708DBE3C14ACF90645560;
+			remoteInfo = ZERO_CHECK;
+		};
+		5425F331741A4D9891929FDB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3ED9859501A246BC894A46B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DA708DBE3C14ACF90645560;
+			remoteInfo = ZERO_CHECK;
+		};
+		7850DFF88A844191A4F2FFEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3ED9859501A246BC894A46B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55C0850AFE6E4E0EBD2958AF;
+			remoteInfo = glfw;
+		};
+		8A9F1F4B14D548A8AA18AE22 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3ED9859501A246BC894A46B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DA708DBE3C14ACF90645560;
+			remoteInfo = ZERO_CHECK;
+		};
+		EFA5B1925B2C4D88A7BE4B11 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3ED9859501A246BC894A46B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7F1CC4E487F842CEA1F3967D;
+			remoteInfo = ALL_BUILD;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01B9ABBD38B84F8085838DD7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = context.c; path = src/context.c; sourceTree = SOURCE_ROOT; };
+		02E45957EE5B4810878F6827 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = internal.h; path = src/internal.h; sourceTree = SOURCE_ROOT; };
+		05582A87AB3A46268B18E6D6 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = glfw3native.h; path = include/GLFW/glfw3native.h; sourceTree = SOURCE_ROOT; };
+		07AE1662AA6F4B2D8E4623E9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = input.c; path = src/input.c; sourceTree = SOURCE_ROOT; };
+		19725B6322804FA29C725478 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = monitor.c; path = src/monitor.c; sourceTree = SOURCE_ROOT; };
+		22945A638D294E9890ADA5F5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = init.c; path = src/init.c; sourceTree = SOURCE_ROOT; };
+		2B2EF7ECE18844A08EB8BDDB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = cocoa_platform.h; path = src/cocoa_platform.h; sourceTree = SOURCE_ROOT; };
+		2CAD07866E5649EFA46E54EB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = posix_thread.c; path = src/posix_thread.c; sourceTree = SOURCE_ROOT; };
+		2D4FB4AFCAE04C9E8F2F0044 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		3621A17929FF43F5A9B658B4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = cocoa_time.c; path = src/cocoa_time.c; sourceTree = SOURCE_ROOT; };
+		4CBF881B09394472BE439784 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_init.m; path = src/cocoa_init.m; sourceTree = SOURCE_ROOT; };
+		51F6F320ACD54DED95805372 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = glfw_config.h; path = ../../../xcode/CGL/deps/glfw/src/glfw_config.h; sourceTree = SOURCE_ROOT; };
+		5CCED1299BD94401A322879D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = cocoa_joystick.h; path = src/cocoa_joystick.h; sourceTree = SOURCE_ROOT; };
+		72A2B351F3EB41C59F94EE1C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = mappings.h; path = src/mappings.h; sourceTree = SOURCE_ROOT; };
+		81D41C8C354D41AEBE1DE392 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		865D6B7EED6649429F804F14 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = egl_context.h; path = src/egl_context.h; sourceTree = SOURCE_ROOT; };
+		87CF31E4B2B6498F9166F02C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = osmesa_context.c; path = src/osmesa_context.c; sourceTree = SOURCE_ROOT; };
+		923863C698B540E9983BB41B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = vulkan.c; path = src/vulkan.c; sourceTree = SOURCE_ROOT; };
+		98A0F65BFE054AD5B1F003BA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_monitor.m; path = src/cocoa_monitor.m; sourceTree = SOURCE_ROOT; };
+		9DD391E1FE254AD883352A91 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = nsgl_context.h; path = src/nsgl_context.h; sourceTree = SOURCE_ROOT; };
+		AD0E98BF3E324C64AEC06965 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = nsgl_context.m; path = src/nsgl_context.m; sourceTree = SOURCE_ROOT; };
+		B6F3205FC95F4486A2AEEA31 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = glfw3.h; path = include/GLFW/glfw3.h; sourceTree = SOURCE_ROOT; };
+		B6F952B88E5E417EBE228DA4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = src/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		C30670DB088642C1ACFF0C32 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_joystick.m; path = src/cocoa_joystick.m; sourceTree = SOURCE_ROOT; };
+		CCFB9B52CC7445CFB4F019AE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = window.c; path = src/window.c; sourceTree = SOURCE_ROOT; };
+		D2C00F540845426E94303B8A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = posix_thread.h; path = src/posix_thread.h; sourceTree = SOURCE_ROOT; };
+		E53E682B7C6B4244A9CC21E3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = osmesa_context.h; path = src/osmesa_context.h; sourceTree = SOURCE_ROOT; };
+		F58138590585481BBD737168 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_window.m; path = src/cocoa_window.m; sourceTree = SOURCE_ROOT; };
+		F65FA2A6EF2F4765A7D8648F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = egl_context.c; path = src/egl_context.c; sourceTree = SOURCE_ROOT; };
+		F7C7CB58961A465B9D95340C /* glfw */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libglfw3.a; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0E13E3C41A56470AA5E87677 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F7C7CB58961A465B9D95340C /* glfw */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1167A48A632B4C53B571D4C1 /* GLFW3 */ = {
+			isa = PBXGroup;
+			children = (
+				3B3FD2C9C3934C4A86B4796E /* uninstall */,
+				21D622F3693448C182DB160E /* glfw */,
+			);
+			name = GLFW3;
+			sourceTree = "<group>";
+		};
+		143E9423C0B240DCB6C2361F /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		21D622F3693448C182DB160E /* glfw */ = {
+			isa = PBXGroup;
+			children = (
+				27CAA55BE45F4F8193B9F870 /* Header Files */,
+				4040773A3D79425D9B724AA4 /* Source Files */,
+				B6F952B88E5E417EBE228DA4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */,
+			);
+			name = glfw;
+			sourceTree = "<group>";
+		};
+		27CAA55BE45F4F8193B9F870 /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				B6F3205FC95F4486A2AEEA31 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */,
+				05582A87AB3A46268B18E6D6 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */,
+				5CCED1299BD94401A322879D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */,
+				2B2EF7ECE18844A08EB8BDDB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */,
+				865D6B7EED6649429F804F14 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */,
+				02E45957EE5B4810878F6827 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */,
+				72A2B351F3EB41C59F94EE1C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */,
+				9DD391E1FE254AD883352A91 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */,
+				E53E682B7C6B4244A9CC21E3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */,
+				D2C00F540845426E94303B8A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */,
+				51F6F320ACD54DED95805372 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		3B3FD2C9C3934C4A86B4796E /* uninstall */ = {
+			isa = PBXGroup;
+			children = (
+				CB51894C44744F78B610F55C /* CMake Rules */,
+				81D41C8C354D41AEBE1DE392 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/CMakeLists.txt */,
+			);
+			name = uninstall;
+			sourceTree = "<group>";
+		};
+		4040773A3D79425D9B724AA4 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				4CBF881B09394472BE439784 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */,
+				C30670DB088642C1ACFF0C32 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */,
+				98A0F65BFE054AD5B1F003BA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */,
+				3621A17929FF43F5A9B658B4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */,
+				F58138590585481BBD737168 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */,
+				01B9ABBD38B84F8085838DD7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */,
+				F65FA2A6EF2F4765A7D8648F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */,
+				22945A638D294E9890ADA5F5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */,
+				07AE1662AA6F4B2D8E4623E9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */,
+				19725B6322804FA29C725478 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */,
+				AD0E98BF3E324C64AEC06965 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */,
+				87CF31E4B2B6498F9166F02C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */,
+				2CAD07866E5649EFA46E54EB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */,
+				923863C698B540E9983BB41B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */,
+				CCFB9B52CC7445CFB4F019AE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		BA5279C8C93A4D7B9E91BF56 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				143E9423C0B240DCB6C2361F /* CMake Rules */,
+				2D4FB4AFCAE04C9E8F2F0044 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		CB51894C44744F78B610F55C /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		FD75BFCCAA91488EA7B8CDF7 = {
+			isa = PBXGroup;
+			children = (
+				1167A48A632B4C53B571D4C1 /* GLFW3 */,
+				BA5279C8C93A4D7B9E91BF56 /* ALL_BUILD */,
+				0E13E3C41A56470AA5E87677 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		55C0850AFE6E4E0EBD2958AF /* glfw */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FDFF81CEB23747249AABA409 /* Build configuration list for PBXNativeTarget "glfw" */;
+			buildPhases = (
+				B91CF295308D4FE299581BCF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B04235C530744626A18FBD28 /* PBXTargetDependency */,
+			);
+			name = glfw;
+			productName = glfw;
+			productReference = F7C7CB58961A465B9D95340C /* glfw */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3ED9859501A246BC894A46B4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1130;
+			};
+			buildConfigurationList = F525DF6218054D548B8332F4 /* Build configuration list for PBXProject "GLFW" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				4EE33AA223ED48C387A61444 /* Debug */,
+				9F4D3B503E004AFEB09CD9BE /* Release */,
+				2EB520C79B3F41A7A3AA0F6E /* MinSizeRel */,
+				9B158CD1FBA747B49991EB69 /* RelWithDebInfo */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = FD75BFCCAA91488EA7B8CDF7;
+			projectDirPath = ../../../../CGL/deps/glfw;
+			projectRoot = "";
+			targets = (
+				7F1CC4E487F842CEA1F3967D /* ALL_BUILD */,
+				7DA708DBE3C14ACF90645560 /* ZERO_CHECK */,
+				55C0850AFE6E4E0EBD2958AF /* glfw */,
+				9174EAA4F28D44D79C3361AE /* install */,
+				CF87BEEE41AC421AA5815073 /* uninstall */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		08EF15119CDE4410ABCD9BF2 /* CMake Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/CMakeScripts/uninstall_cmakeRulesBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		097FD6FD7C4443269BD98D77 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		34E4EBFFC73941668702D506 /* CMake Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/CMakeScripts/ZERO_CHECK_cmakeRulesBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		379E19A0684B45A894A1BF8E = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		69332A99291A45EF9B447026 /* CMake PostBuild Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake PostBuild Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/CMakeScripts/install_postBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		6F4707FDD85149E7B479F494 /* CMake Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/CMakeScripts/ALL_BUILD_cmakeRulesBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		C6038FD6F04C4440A2EF5348 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		D57B5D3862C0455999736BE6 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B91CF295308D4FE299581BCF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				390B3CABC12B47018503804D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */,
+				12064EB5BF6A407CAE490026 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */,
+				C59305313E014358B071ADD0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */,
+				6BDD373087D3444AB8263799 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */,
+				482F5362C5544D4A87487CCB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */,
+				6819D78417354F0EA0E68D12 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */,
+				D0CC1E9C44254080A3163992 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */,
+				EC6B792531FF4E4BAAAE9A07 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */,
+				41FAF8C24EDA4BCDBAEC3515 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */,
+				DB10429698F24779B66CEF8B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */,
+				AC96D15F96134CB9ACFA24CD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */,
+				F24B6383AE4A4D32A61EAC84 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */,
+				5B6D735B8E844AC1818E7981 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */,
+				DE845C2EDFF341E789C3EFBD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */,
+				702ADB22D9B146279952D2CA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5075012CA7594E5EB55402F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7F1CC4E487F842CEA1F3967D /* ALL_BUILD */;
+			targetProxy = EFA5B1925B2C4D88A7BE4B11 /* PBXContainerItemProxy */;
+		};
+		6EA831F16D3147C590B7A8C7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DA708DBE3C14ACF90645560 /* ZERO_CHECK */;
+			targetProxy = 5425F331741A4D9891929FDB /* PBXContainerItemProxy */;
+		};
+		8E283E9E327E4E2E8F5DD38E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DA708DBE3C14ACF90645560 /* ZERO_CHECK */;
+			targetProxy = 29B02FCD82EA4DE995A47829 /* PBXContainerItemProxy */;
+		};
+		B04235C530744626A18FBD28 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DA708DBE3C14ACF90645560 /* ZERO_CHECK */;
+			targetProxy = 8A9F1F4B14D548A8AA18AE22 /* PBXContainerItemProxy */;
+		};
+		F89196C188C6424B95FFC2D2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 55C0850AFE6E4E0EBD2958AF /* glfw */;
+			targetProxy = 7850DFF88A844191A4F2FFEE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		058CAE2A7F3F4F20B42D5874 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "    -DNDEBUG -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		1F3CEC097490483AB75C0257 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		21BC626B92584990B4EB603B /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		37567370A75C41639D367352 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/build";
+			};
+			name = MinSizeRel;
+		};
+		42EFEEA149604461B497C9EE /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		4AE802402EA24684B0D7AF56 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		52BE3CF8EBCB41F78B054643 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		61BC78E3A2054273A7CD4A9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		77C6C0C85FB34D90A567BC55 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		8132F6A3653C43B1B38393EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/build";
+			};
+			name = Debug;
+		};
+		83F5F13942AC490DB97EA51F /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/build";
+			};
+			name = RelWithDebInfo;
+		};
+		873F63A3EEFD4A069788773E /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		8F6EE43588924BDFB06B4D24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		97401C523FD8448A928957C5 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		9EC6107DE9694CB5A6C68273 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "   -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		AAC076A09C274071B6CCD0BF /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		B4373C1EA2F140539831BA92 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		C3765E13125241CF96103DFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		CD8E33725FF94DFD8068D085 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		D194E7B3370E4ADF9A45253D /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		D7E6245EC69249878DC4B538 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "    -DNDEBUG -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		D8E990EEFCDC4533BD0B7EFB /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "       -DNDEBUG -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		E43B0C5EB076434A81761A42 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/build";
+			};
+			name = Release;
+		};
+		F13A6435A2984183BE40A5DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		50F25D12AA864D648173DDA6 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52BE3CF8EBCB41F78B054643 /* Debug */,
+				61BC78E3A2054273A7CD4A9C /* Release */,
+				21BC626B92584990B4EB603B /* MinSizeRel */,
+				AAC076A09C274071B6CCD0BF /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		825E7E8AC7194F8599D395C3 /* Build configuration list for PBXAggregateTarget "install" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F6EE43588924BDFB06B4D24 /* Debug */,
+				C3765E13125241CF96103DFA /* Release */,
+				873F63A3EEFD4A069788773E /* MinSizeRel */,
+				77C6C0C85FB34D90A567BC55 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E59FB23C79FD4FF884362942 /* Build configuration list for PBXAggregateTarget "uninstall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F13A6435A2984183BE40A5DC /* Debug */,
+				CD8E33725FF94DFD8068D085 /* Release */,
+				B4373C1EA2F140539831BA92 /* MinSizeRel */,
+				97401C523FD8448A928957C5 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F3505C62865644EAA50E0C12 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AE802402EA24684B0D7AF56 /* Debug */,
+				1F3CEC097490483AB75C0257 /* Release */,
+				42EFEEA149604461B497C9EE /* MinSizeRel */,
+				D194E7B3370E4ADF9A45253D /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F525DF6218054D548B8332F4 /* Build configuration list for PBXProject "GLFW" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8132F6A3653C43B1B38393EF /* Debug */,
+				E43B0C5EB076434A81761A42 /* Release */,
+				37567370A75C41639D367352 /* MinSizeRel */,
+				83F5F13942AC490DB97EA51F /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FDFF81CEB23747249AABA409 /* Build configuration list for PBXNativeTarget "glfw" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9EC6107DE9694CB5A6C68273 /* Debug */,
+				D7E6245EC69249878DC4B538 /* Release */,
+				058CAE2A7F3F4F20B42D5874 /* MinSizeRel */,
+				D8E990EEFCDC4533BD0B7EFB /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3ED9859501A246BC894A46B4 /* Project object */;
+}

@@ -24,7 +24,24 @@ Ray Camera::generate_ray_for_thin_lens(double x, double y, double rndR, double r
   // compute position and direction of ray from the input sensor sample coordinate.
   // Note: use rndR and rndTheta to uniformly sample a unit disk.
 
-  return Ray();
+    double tan_h = tan(0.5 * hFov * PI / 180);
+    double tan_v = tan(0.5 * vFov * PI / 180);
+    Vector3D v_camera = Vector3D((2 * x * tan_h) - tan_h, (2 * y * tan_v) - tan_v, -1);
+    Vector3D v_world = c2w * v_camera;
+    v_world.normalize();
+    Ray redr = Ray(pos, v_world);
+
+
+    double tempx = lensRadius * sqrt(rndR) * cos(rndTheta);
+    double tempy = lensRadius * sqrt(rndR) * sin(rndTheta);
+    Vector3D pLens = Vector3D(tempx, tempy, 0);
+    Vector3D pFocus = v_camera * focalDistance - pLens;
+    pFocus.normalize();
+    Ray bluer = Ray(c2w * pLens + pos, c2w * pFocus);
+    bluer.max_t = fClip;
+    bluer.min_t = nClip;
+
+  return bluer;
 }
 
 

@@ -9,48 +9,132 @@
       padding-left: 100px;  
     }  
   </style> 
-<title>Your Name  |  CS 184</title>
+<title>Ziye Zhong |  CS 184</title>
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <link rel="stylesheet" type="text/css" href="style.css" media="screen" />
 </head>
 <body>
 <br />
 <h1 align="middle">Assignment 3: PathTracer</h1>
-    <h2 align="middle">Your Name</h2>
+    <h2 align="middle">Ziye Zhong</h2>
 
     <div class="padded">
-        <p>Use this section to write an overview of the assignment. All of the text in your write-up should be <em>in your own words</em>. If you need to add additional HTML features to this document, you can search the <a href="http://www.w3schools.com/">http://www.w3schools.com/</a> website for instructions. To edit the HTML, you can just copy and paste existing chunks and fill in the text and image file names appropriately.</p>
-        <o>The website writeup is intended to be a self-contained walkthrough of the assignment: we want this to be a piece of work which showcases your understanding of relevant concepts through both mesh images as well as written explanations about what you did to complete each part of the assignment. Try to be as clear and organized as possible when writing about your own output files or extensions to the assignment. We want to understand what you've achieved and how you've done it!</p> 
-        <p>If you are well-versed in web development, feel free to ditch this template and make a better looking page. Just make sure that you include all the components as we've laid them out here. </p>
+        <p> The project is built based on the ray tracer from Project 3-1. The renderer is now able to render mirror and glass models, and can also render with depth of field effect.</p>
+        <p> The implementation of mirror models involves perfect specular reflection of the light, and glass models involves refraction. In the part of depth of field, I used a thin lens camera model instead of the pinhole camera model, to achieve the focus effect. After implementing these parts, I now have a better understanding of the relationship between the material and the light. </p>
 
-    <h2 align="middle">Part 1: Ray Generation and Intersection</h2>
-        <p>Describe what you did in Part 1. etc...</p>
+    <br>
+        
+    <h2 align="middle">Part 1: Mirror and Glass Materials</h2>
+    
+    <ul>
+        <li><p>Below is a sequence of images of CBspheres.dae, rendered with max_ray_depth equals to 0, 1, 2, 3, 4, 5, and 100, 64 samples per pixel and 4 samples per light.</p></li>
+        
         <div align="center">
             <table style="width=100%">
                 <tr>
-                    <td align="middle">
-                    <img src="images/example_image.png" width="480px" />
-                    <figcaption align="middle">Results Caption: my bunny is the bounciest bunny</figcaption>
+                    <td>
+                        <img src="images/part1/CBspheres_0.png" width="480px" />
+                        <figcaption align="middle">max_ray_depth = 0</figcaption>
+                    </td>
+                    <td>
+                        <img src="images/part1/CBspheres_1.png" width="480px" />
+                        <figcaption align="middle">max_ray_depth = 1</figcaption>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="images/part1/CBspheres_2.png" width="480px" />
+                        <figcaption align="middle">max_ray_depth = 2</figcaption>
+                    </td>
+                    <td>
+                        <img src="images/part1/CBspheres_3.png" width="480px" />
+                        <figcaption align="middle">max_ray_depth = 3</figcaption>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="images/part1/CBspheres_4.png" width="480px" />
+                        <figcaption align="middle">max_ray_depth = 4</figcaption>
+                    </td>
+                    <td>
+                        <img src="images/part1/CBspheres_5.png" width="480px" />
+                        <figcaption align="middle">max_ray_depth = 5</figcaption>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img src="images/part1/CBspheres_100.png" width="480px" />
+                        <figcaption align="middle">max_ray_depth = 100</figcaption>
+                    </td>
                 </tr>
             </table>
         </div>
-        <p>Here is an example of how to include a simple formula:</p>
-        <p align="middle"><pre align="middle">a^2 + b^2 = c^2</pre></p>
-        <p>or, alternatively, you can include an SVG image of a LaTex formula.</p>
-        <p>This time it's your job to copy-paste in the rest of the sections :)</p>
-
-
-
-    <h2 align="middle">A Few Notes On Webpages</h2>
-        <p>Here are a few problems students have encountered in the past. You will probably encounter these problems at some point, so don't wait until right before the deadline to check that everything is working. Test your website on the instructional machines early!</p>
+        
+        <li><p>When max_ray_depth = 0, there is only light from the ceiling shown, because we can only see the objects directly emitting the light to the camera.</p></li>
+        <li><p>When max_ray_depth = 1, not only the objects directly emitting the light are shown, but also the objects having rays bounced once to the camera. Thus, the room and the ceiling light’s reflections on the spheres are shown.</p></li>
+        <li><p>When max_ray_depth = 2, the image shows the mirror and the glass. The glass is dark because there is not adequate bounce going through. Also in the reflection of mirror, the glass sphere is very dark and not translucent. </p></li>
+        <li><p>When max_ray_depth = 3, the image becomes brighter. Both the mirror and glass spheres are shown better. We can see through the glass sphere, but it is still little dark, and it is even darker in the reflection of the mirror.</p></li>
+        <li><p>When max_ray_depth = 4, the image has better performance on both spheres. The glass sphere becomes more translucent. In the reflection of the mirror, we start to see through the purple wall from the glass ball. We can also see the bright spot on the right wall, refracted by the glass ball. </p></li>
+        <li><p>When max_ray_depth = 5, the refraction on the right wall is more obvious. </p></li>
+        <li><p>When max_ray_depth = 100, the image doesn’t have large difference with the one when max_ray_depth = 5. Both of the actual glass sphere and the one in the mirror are a little brighter, and translucent enough.</p></li></ul>
+        
+        <br>
+        
+        <h2 align="middle">Part 4: Depth of Field</h2>
         <ul>
-        <li>Your main report page should be called index.html.</li>
-        <li>Be sure to include and turn in all of the other files (such as images) that are linked in your report!</li>
-        <li>Use only <em>relative</em> paths to files, such as <pre>"./images/image.jpg"</pre>
-        Do <em>NOT</em> use absolute paths, such as <pre>"/Users/student/Desktop/image.jpg"</pre></li>
-        <li>Pay close attention to your filename extensions. Remember that on UNIX systems (such as the instructional machines), capitalization matters. <pre>.png != .jpeg != .jpg != .JPG</pre>
-        <li>Be sure to adjust the permissions on your files so that they are world readable. For more information on this please see this tutorial: <a href="http://www.grymoire.com/Unix/Permissions.html">http://www.grymoire.com/Unix/Permissions.html</a></li>
-        <li>And again, test your website on the instructional machines early!</li>
+            <li><p>A pinhole camera model is an ideal model that the camera aperture is only a point. Only the ray going though this point is traced, and then the three-dimensional world is projected on the image plane. The ray wouldn’t change its direction when passing the aperture. Also, no matter its distance to the camera, everything is in focus. On the other hand, a thin-lens camera model has a lens with a focal distance. Although the actual thickness of the lens is ignored, the rays passing through the lens will change the direction (except the ray passing through the lens’ center). Only the objects within this distance are in focus. A thin-lens camera is more like the camera in reality, and it provides a more realistic outcome than a pinhole camera model.</p></li>
+            <li><p>Below is a series of images that focus at 4 different depths with the same aperture size. We can tell that as the depth increases, the focused portion is gradually moving backwards.</p></li>
+            <div align="center">
+                <table style="width=100%">
+                    <tr>
+                        <td>
+                            <img src="images/part4/CBdragon_0.4_4.5.png" width="480px" />
+                            <figcaption align="middle">depths of field = 4.50</figcaption>
+                        </td>
+                        <td>
+                            <img src="images/part4/CBdragon_0.4_4.66.png" width="480px" />
+                            <figcaption align="middle">depths of field = 4.66</figcaption>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="images/part4/CBdragon_0.4_4.83.png" width="480px" />
+                            <figcaption align="middle">depths of field = 4.83</figcaption>
+                        </td>
+                        <td>
+                            <img src="images/part4/CBdragon_0.4_5.png" width="480px" />
+                            <figcaption align="middle">depths of field = 5.00</figcaption>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <li><p>Below is a series of images that have different aperture sizes, focused at the same point. We can tell that as the aperture size increases, the background becomes more blurry, and the focused area is smaller. </p></li>
+            <div align="center">
+                <table style="width=100%">
+                    <tr>
+                        <td>
+                            <img src="images/part4/CBdragon_0.05_4.5.png" width="480px" />
+                            <figcaption align="middle">aperture size = 0.05</figcaption>
+                        </td>
+                        <td>
+                            <img src="images/part4/CBdragon_0.2_4.5.png" width="480px" />
+                            <figcaption align="middle">aperture size = 0.2</figcaption>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="images/part4/CBdragon_0.4_4.5.png" width="480px" />
+                            <figcaption align="middle">aperture size = 0.4</figcaption>
+                        </td>
+                        <td>
+                            <img src="images/part4/CBdragon_0.6_4.5.png" width="480px" />
+                            <figcaption align="middle">aperture size = 0.6</figcaption>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </ul>
+        
 </div>
 </body>
 </html>

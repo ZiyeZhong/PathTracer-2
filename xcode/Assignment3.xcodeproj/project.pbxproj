@@ -1,0 +1,1916 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		7DA708DBE3C14ACF90645560 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 489563D99A74404A8AD8DF7D /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				30431E8F88484612A50BDF71 /* CMake Rules */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		7F1CC4E487F842CEA1F3967D /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 984C54D692B74BB69498FDB2 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				313713C02F1E40FA96E8151D /* CMake Rules */,
+			);
+			dependencies = (
+				95F3935973DB4E7C88175754 /* PBXTargetDependency */,
+				B991FCC73EAC4C7E8118C78B /* PBXTargetDependency */,
+				AF0088132AF448BDA1454AF3 /* PBXTargetDependency */,
+				2884A5C41BB2456584F01A9E /* PBXTargetDependency */,
+				ED72F62484784F5999719FD1 /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+		9174EAA4F28D44D79C3361AE /* install */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = B96134E6120E4084B7C7A89E /* Build configuration list for PBXAggregateTarget "install" */;
+			buildPhases = (
+				8449425D44A94A4DA0EECE05 /* CMake PostBuild Rules */,
+			);
+			dependencies = (
+				459EBAE021C347678B907515 /* PBXTargetDependency */,
+			);
+			name = install;
+			productName = install;
+		};
+		CF87BEEE41AC421AA5815073 /* uninstall */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = B3B9C4B61E62493083298C9D /* Build configuration list for PBXAggregateTarget "uninstall" */;
+			buildPhases = (
+				BCC3E0A5AB11496A88214AC1 /* CMake Rules */,
+			);
+			dependencies = (
+			);
+			name = uninstall;
+			productName = uninstall;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		000352C40213439886814EDD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/light.h */ = {isa = PBXBuildFile; fileRef = C37A6C53ABCF4AC0865915BE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/light.h */; };
+		00A3913F3C7F4C40ABB60616 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.h */ = {isa = PBXBuildFile; fileRef = 31765AE4878A4FD0845F867C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.h */; };
+		060E5BCFDE3A4C5CB3A3F52B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.h */ = {isa = PBXBuildFile; fileRef = 99EFC07B3FE8463E948006BB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.h */; };
+		0A708BEE888C47BCA7A4B957 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.h */ = {isa = PBXBuildFile; fileRef = 9C3884A5ECDF40B28899B673 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.h */; };
+		0C06F8F2A9E94678AAB212A1 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.cpp */ = {isa = PBXBuildFile; fileRef = 1D8F5CCADF594C898BCABA4F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.cpp */; };
+		0D717FB9139F447284EBD705 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdtext.cpp */ = {isa = PBXBuildFile; fileRef = 9D2A8F880EAF44A793687DEA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdtext.cpp */; };
+		132C3357B401427FA1A66D66 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.cpp */ = {isa = PBXBuildFile; fileRef = CD509E018CB346F883759278 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.cpp */; };
+		14B7872AEFEB44FBAB59E290 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/renderer.h */ = {isa = PBXBuildFile; fileRef = 7F3F8588214A4B02B701C4EE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/renderer.h */; };
+		178883E3E1B044BC87BDBFBC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/advanced_bsdf.cpp */ = {isa = PBXBuildFile; fileRef = 785A46154C934F7B974F3F55 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/advanced_bsdf.cpp */; };
+		18BBA590DC354B9F8483E206 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.cpp */ = {isa = PBXBuildFile; fileRef = 223AC283A6E044ACB8931DF9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.cpp */; };
+		193F9032D9A64DF7A00E0ABF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/image.h */ = {isa = PBXBuildFile; fileRef = FA4E8BD3C1CE4A60AE721FC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/image.h */; };
+		19DEC5F3348D4D2E9B75F1DF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh_view.h */ = {isa = PBXBuildFile; fileRef = 267ACFAFF57F4A6FAAEDE176 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh_view.h */; };
+		1E133CC54D964C9AAB450B7B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 67BBD28EF17743128235CB9A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/CMakeLists.txt */; };
+		21FC342E0F2248408715EACA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */ = {isa = PBXBuildFile; fileRef = 7F92CD03DCC349ADA2337A49 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */; };
+		2710FB5DD657480BADF1405D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.cpp */ = {isa = PBXBuildFile; fileRef = F2C6657B0B7A4149AB01845E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.cpp */; };
+		28B71A88334C4F7E9129933C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.h */ = {isa = PBXBuildFile; fileRef = 9DE5EDA5F9394A049F9A5B33 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.h */; };
+		29DC6A94EBC7481997D5ABF7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/work_queue.h */ = {isa = PBXBuildFile; fileRef = 739F41DC530544CD832AE9FB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/work_queue.h */; };
+		29EEB4122EC3484DA6C3531F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/directional_light.h */ = {isa = PBXBuildFile; fileRef = 9276B2EF3A434F40906A65EB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/directional_light.h */; };
+		2AA9C02560B04D55AEEC900D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/point_light.h */ = {isa = PBXBuildFile; fileRef = 5C299EA1CAEA4BC89F556386 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/point_light.h */; };
+		2F7AB047444A45B2870C9A25 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */ = {isa = PBXBuildFile; fileRef = E97C2EA59A714A1899E7FCE1 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		3262C5694D2246AE9BE483EF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.cpp */ = {isa = PBXBuildFile; fileRef = 43F50C108F2147BABC1200C9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.cpp */; };
+		341CB5B7D5B2408AA2CD3225 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/spectrum.cpp */ = {isa = PBXBuildFile; fileRef = A637375316BD44EDAB3E0D4E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/spectrum.cpp */; };
+		361307A4C3B84C3F9156E4AD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/color.cpp */ = {isa = PBXBuildFile; fileRef = B3BBA801014348A69E066F19 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/color.cpp */; };
+		37B11F77C47C46339E91C4E9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/spot_light.h */ = {isa = PBXBuildFile; fileRef = 51547AA574CC488EB1970DE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/spot_light.h */; };
+		38A3C8A021F643DBA8B749CD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/random_util.h */ = {isa = PBXBuildFile; fileRef = 1AB7B70CF53F4C7D99443417 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/random_util.h */; };
+		3E2BB62BAC13463288FF5E1D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 4701C5E9756C439A8BB61163 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/CMakeLists.txt */; };
+		3E325942F7954DE489FC198B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.h */ = {isa = PBXBuildFile; fileRef = 435E327412DD44259ABF88FF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.h */; };
+		3E575EA9D83C4C5AA4C7A7BF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.h */ = {isa = PBXBuildFile; fileRef = D7555754B7674618AE1BBD7C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.h */; };
+		3E62BC7A8F9B43C7919BB483 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/quaternion.cpp */ = {isa = PBXBuildFile; fileRef = E8EB41BA04BB4337B65A2F42 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/quaternion.cpp */; };
+		3ED9EB92E127458C84D3D465 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */ = {isa = PBXBuildFile; fileRef = 42D6E9F1907E4CC79C393614 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */; };
+		3F00F089E2F04614B5172B80 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.cpp */ = {isa = PBXBuildFile; fileRef = EEC2A2F590E24504B7C3F282 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.cpp */; };
+		411C605262EB4F7788BDDCE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector2D.cpp */ = {isa = PBXBuildFile; fileRef = 0EB558FC818E40A6A9119E89 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector2D.cpp */; };
+		43DB18C2CB5A4BDBA5F6E7F7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.cpp */ = {isa = PBXBuildFile; fileRef = D782F89572254558B8C793F5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.cpp */; };
+		44BFDC55C1D44E1D97F01BEF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada_info.h */ = {isa = PBXBuildFile; fileRef = 16F7DBC42CC64FE697338220 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada_info.h */; };
+		45FB5418F1A84464BD8C7853 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/base64.cpp */ = {isa = PBXBuildFile; fileRef = 7CA9EA8C7E6C4BC3BC935D72 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/base64.cpp */; };
+		4624D194FC9044ECA2BE7E85 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.cpp */ = {isa = PBXBuildFile; fileRef = 89D38EA57CA140C8A9493C28 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.cpp */; };
+		4879D5DA70304FE6B4D79FD3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */ = {isa = PBXBuildFile; fileRef = 1A364A5A2F8C43E8B7FD9C6B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */; };
+		4AB0C132C6714B46B16666D2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */ = {isa = PBXBuildFile; fileRef = 6729CF99DD7F43029BC84F65 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */; };
+		4AEEDE737BF34BF79A61148A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.h */ = {isa = PBXBuildFile; fileRef = DBFC60C6CC804D72BF27FC42 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.h */; };
+		4BF1AA551C18476184BBB923 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.cpp */ = {isa = PBXBuildFile; fileRef = 8C5888AE952D4CC0AA4A53AD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.cpp */; };
+		4DC6F00978FF4926926C0ADB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glew.c */ = {isa = PBXBuildFile; fileRef = 989C0719397D495FBB2A4BC0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glew.c */; };
+		505F8EAB9E2F4E299A93723C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.h */ = {isa = PBXBuildFile; fileRef = 446344891299401EA250E017 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.h */; };
+		5674396B9CA44C5FB4E907DA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/material.h */ = {isa = PBXBuildFile; fileRef = CBA19A5E393A4301BF848127 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/material.h */; };
+		58A82FCD5AC44289973486E0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/primitive.h */ = {isa = PBXBuildFile; fileRef = EA08262D06AF48A999D937C8 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/primitive.h */; };
+		5B4273EEE3B94E8685B33C54 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/mutablePriorityQueue.h */ = {isa = PBXBuildFile; fileRef = B9180EE960434C60B7A4533F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/mutablePriorityQueue.h */; };
+		5CCA207336A940E8B9F46990 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bbox.h */ = {isa = PBXBuildFile; fileRef = 6D818951D5F748D2B2C78F9A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bbox.h */; };
+		668533F4E4634E8E81203423 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 8D5D2D88396A4EF0A9B58854 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CMakeLists.txt */; };
+		67AF104144C54B3A8A3466AE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */ = {isa = PBXBuildFile; fileRef = 6EB401147A8745919AB4E2DC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */; };
+		6838E7D67B9C4E4CB21A25F9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */ = {isa = PBXBuildFile; fileRef = 9F76D896738347FC95F18147 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		6946839098834FA7A9FD2E00 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.cpp */ = {isa = PBXBuildFile; fileRef = A46E4D11A9434C9DA59FF3BF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.cpp */; };
+		6B19D2DF5F044244A003BFB2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.h */ = {isa = PBXBuildFile; fileRef = 18DF13CDB2434485896D0BC0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.h */; };
+		6C98A81677344A6EAC276DE5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/triangle.h */ = {isa = PBXBuildFile; fileRef = F4523DD328F24F8BA1B9C7FF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/triangle.h */; };
+		7129F1F91568424D9806E145 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */ = {isa = PBXBuildFile; fileRef = 058F69FF8AE94FE9B7761C86 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */; };
+		72EA1E0C96C0440A8D90071E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/draw_style.h */ = {isa = PBXBuildFile; fileRef = 20CECE6CA2FE4AD9B5A030EF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/draw_style.h */; };
+		74FE96C2DDFF4980AC485493 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/visualinfo.c */ = {isa = PBXBuildFile; fileRef = 7856AF3200B946DEA5B0D90E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/visualinfo.c */; };
+		76EC3C6E27FB4B10AAFBD1B9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */ = {isa = PBXBuildFile; fileRef = F54E450ABCE3412BB1AC8035 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */; };
+		77FC267964AB4629A09679E6 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.cpp */ = {isa = PBXBuildFile; fileRef = C33091CDB74D40509DCE564C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.cpp */; };
+		78636B46C4274549A5710AFE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */ = {isa = PBXBuildFile; fileRef = 0994C34196A44340BA515702 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */; };
+		7978F796F52F4B8887780EE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.cpp */ = {isa = PBXBuildFile; fileRef = 043AB6AA49E24CFFBA540B65 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.cpp */; };
+		7D0873E5AD974F3DBE925475 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/lodepng.cpp */ = {isa = PBXBuildFile; fileRef = A4E1C51551DF4908BEE30B25 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/lodepng.cpp */; };
+		8146C887BF4045B98DF47DEA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */ = {isa = PBXBuildFile; fileRef = 869BA724BDDA4FF8BB2F2B48 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */; };
+		82F74D1BEE5E429399EA21F5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */ = {isa = PBXBuildFile; fileRef = C815964A61B64E24841EC713 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */; };
+		8513D1010C9C4DCC9D3F938F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */ = {isa = PBXBuildFile; fileRef = B9E43BC238A14BCDBF2421E9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */; };
+		8937742DFF93445B8E1AFA56 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/scene.h */ = {isa = PBXBuildFile; fileRef = 2C4BAAFF143442BABB832F49 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/scene.h */; };
+		89A69BF3ACB84CF2AAAE7AFE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */ = {isa = PBXBuildFile; fileRef = E92FC53EFC76495E98F3668C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		8A39C558432E4526B66628EC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/path.cpp */ = {isa = PBXBuildFile; fileRef = 4D75A34CE8924CDFB0EE910B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/path.cpp */; };
+		8BF0DB566A3E40FEA9EA2B1E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */ = {isa = PBXBuildFile; fileRef = F575EC9394DE4A6E82FA0710 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		8D7AD9DCD9C2417FA08D2E73 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.h */ = {isa = PBXBuildFile; fileRef = DEBAA8CA3E5C4773901BD831 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.h */; };
+		8DAC6074080F476E812D24F2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */ = {isa = PBXBuildFile; fileRef = A177221773B24B048C766277 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		8DE53927868240DD8C945FE4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdfont.cpp */ = {isa = PBXBuildFile; fileRef = D3C8FA9F9E9A4B1DA1076AFC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdfont.cpp */; };
+		8EA5EB2F259C47B28FF4BDE4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.cpp */ = {isa = PBXBuildFile; fileRef = E758F1BF0ADA40F687F0E38F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.cpp */; };
+		9345C182EADD46A093EB5CB7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.cpp */ = {isa = PBXBuildFile; fileRef = 16A70B9BD52C4584A104ACAC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.cpp */; };
+		93C61B2A87FB468C8ADC08AE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glewinfo.c */ = {isa = PBXBuildFile; fileRef = 88899A32B9B844BAB0590DFD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glewinfo.c */; };
+		9C8EB986DC5F40F3A23A3404 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.cpp */ = {isa = PBXBuildFile; fileRef = 808FD2EC3AB5489C9900A95A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.cpp */; };
+		9FFABAAAC7054846B5BEB2A8 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */ = {isa = PBXBuildFile; fileRef = 7D74981DA79F46C08EA931F0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */; };
+		A34C066649BD468385247A92 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.cpp */ = {isa = PBXBuildFile; fileRef = C97CFCA8B6EA4AC480A5D75B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.cpp */; };
+		A4423351429F45A78B2BCC77 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/intersection.h */ = {isa = PBXBuildFile; fileRef = 4B50AEFE1C5B43508E621298 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/intersection.h */; };
+		A56CA09E1B5D4CFBA9692B5D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.cpp */ = {isa = PBXBuildFile; fileRef = 4CA54A779B8B4F7F940D9232 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.cpp */; };
+		A6E39BC50F5F49E2A7075C27 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/pathtracer.h */ = {isa = PBXBuildFile; fileRef = A4302FEDC07B4CAB9C0F9926 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/pathtracer.h */; };
+		ABA4E0C431F44080ABCE4EDB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = ECF88F708C46414DBAA46BF3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */; };
+		AD02FEEC6FEC4E288DC66F4D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera_lens.cpp */ = {isa = PBXBuildFile; fileRef = 0DF46DADE5434CA89490122C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera_lens.cpp */; };
+		B4AACA6FF3CF4E598E8CE902 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/tinyxml2.cpp */ = {isa = PBXBuildFile; fileRef = F124146BF11A42238B314113 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/tinyxml2.cpp */; };
+		B89A637203584F419D7CC60A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix3x3.cpp */ = {isa = PBXBuildFile; fileRef = 53F7140A5B374F3888DA1DE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix3x3.cpp */; };
+		B8A147484F874525B39A04B4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bvh.h */ = {isa = PBXBuildFile; fileRef = A8E679D9B4CA472DB2D7443D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bvh.h */; };
+		B9C0C0AEA35441088BFC3302 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/main.cpp */ = {isa = PBXBuildFile; fileRef = 513E291AD68B4DFBA37CB765 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/main.cpp */; };
+		BA98EDCCF8EB416FA36CDC99 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.h */ = {isa = PBXBuildFile; fileRef = 5690EC1E5D244441B584AB5A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.h */; };
+		BB059A1F2448480F8B204827 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/bsdf.h */ = {isa = PBXBuildFile; fileRef = 92BE1990A2CF41BC90BB7A9B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/bsdf.h */; };
+		BC37B9D69E134A71803031AB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.h */ = {isa = PBXBuildFile; fileRef = 4CC2911B417B4D309DA6B677 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.h */; };
+		C083AEFBFE8742C4B82543C2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix4x4.cpp */ = {isa = PBXBuildFile; fileRef = 9AC340622E4A490CBA2504E4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix4x4.cpp */; };
+		C5D1C65C12CC4DBCAAD6087F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/complex.cpp */ = {isa = PBXBuildFile; fileRef = 0E77C9D6705146ADAD8AE9D7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/complex.cpp */; };
+		C8B51F4E2A314FCABC6C1AAD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/ray.h */ = {isa = PBXBuildFile; fileRef = 43FECE03F52B4002A759D41E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/ray.h */; };
+		C97ECAC87CE842FBB62DBBE3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.h */ = {isa = PBXBuildFile; fileRef = 7F6EB36972C94C96A59C94AB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.h */; };
+		CC9319C8B0D34C27A12BBCCA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/viewer.cpp */ = {isa = PBXBuildFile; fileRef = 810F75EE921440368E0EFAC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/viewer.cpp */; };
+		CDD6C10C6D1241839CE5260D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */ = {isa = PBXBuildFile; fileRef = 1F22C1D8C70E42CE855DAFE9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */; };
+		CE1C8319D3DD43059A2291DC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector3D.cpp */ = {isa = PBXBuildFile; fileRef = 09B46ECDE1E4412FBBD3E792 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector3D.cpp */; };
+		D59A443959DD42B1ACE8B5FC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/area_light.h */ = {isa = PBXBuildFile; fileRef = 9D8A912D4EAB4B459384F08F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/area_light.h */; };
+		D9F2D0E0FF7D44B2A90D6DF4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */ = {isa = PBXBuildFile; fileRef = BBE18695C2C34291B7D2C656 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */; };
+		DB5174F9DF7043BEA3C9D074 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */ = {isa = PBXBuildFile; fileRef = BE9648278C5E456FB983DF18 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */; };
+		DBFB968D738A44D285B37361 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/sphere.h */ = {isa = PBXBuildFile; fileRef = F1C979CFCF1B432997751A62 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/sphere.h */; };
+		DF9D413C2A63449997ADD4EE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */ = {isa = PBXBuildFile; fileRef = 1BB1A65A5D7742CBB1620257 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		E355B95ED0204063A6CEA302 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.h */ = {isa = PBXBuildFile; fileRef = D0BB0CA206944E799684EC89 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.h */; };
+		E4C5382D327F416B9644A11B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/environment_light.h */ = {isa = PBXBuildFile; fileRef = 4667129D67C346FC83B2262E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/environment_light.h */; };
+		E6D550E1BA21432A9FEC480D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.h */ = {isa = PBXBuildFile; fileRef = 666D3AF73E8E4A7790F04CF2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.h */; };
+		E8EE2E34F6E545018266FBC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/aggregate.h */ = {isa = PBXBuildFile; fileRef = F4CEF9023BC24495BFE28707 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/aggregate.h */; };
+		E944EA3CA8294DF5B1F9F7C0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector4D.cpp */ = {isa = PBXBuildFile; fileRef = 31385E61A2BB465C9F682CAF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector4D.cpp */; };
+		EB6F502987844098B96A4E6E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */ = {isa = PBXBuildFile; fileRef = E50C9984B32A49EC9BD26A2E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */; };
+		EBDDD80BBC1A4EC28F914D96 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */ = {isa = PBXBuildFile; fileRef = B2389C7ABC6141C0BF329A70 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */; };
+		EC09A5D62DCE476E85782CA0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.cpp */ = {isa = PBXBuildFile; fileRef = 6B4736CEE08B433782307438 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.cpp */; };
+		EE2D355CCFBC41D5A2F53819 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */ = {isa = PBXBuildFile; fileRef = 3558049316DC4E4EB643C007 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		EFA12ABCA6844DDF9481CC75 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */ = {isa = PBXBuildFile; fileRef = B2DAF785B3A241CC922ACE76 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */; settings = {COMPILER_FLAGS = "-Wdeclaration-after-statement"; }; };
+		F0A975810F4246FB97A27E54 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.h */ = {isa = PBXBuildFile; fileRef = 6AE5F160EC7F405C8AE7B9AC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.h */; };
+		F11BFAB5E50C4230A12AA169 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */ = {isa = PBXBuildFile; fileRef = C97F4A74FB6E48F99A2C501C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */; };
+		F7A941F458064BDABFB7A6FB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.h */ = {isa = PBXBuildFile; fileRef = 6C92413EEA0C4603A233E07B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.h */; };
+		FD746088386C4432B5C7BD4C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera.h */ = {isa = PBXBuildFile; fileRef = 012CA68A308442FA913E6666 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera.h */; };
+		FE41F6C21345459CA5437A9D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.h */ = {isa = PBXBuildFile; fileRef = E104B586836C46A5B4EB5DC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.h */; };
+		FF2ECAFD8DB94452838C61CB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/ambient_light.h */ = {isa = PBXBuildFile; fileRef = 55F3AB1317F14075887D243E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/ambient_light.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		51207218C83D41D09FC37A20 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		5FED28F28C164DCE9C3DAB2B /* Release */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Release;
+		};
+		88F1B25F908645688DD7C6D8 /* RelWithDebInfo */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = RelWithDebInfo;
+		};
+		E6F933A1CA5B49309D4118C5 /* MinSizeRel */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = MinSizeRel;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		00ADA6F639F547E188C85872 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 60B172D2FF984E89BBC890A0;
+			remoteInfo = CGL;
+		};
+		167AB90EE7464D8EAAE53772 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55C0850AFE6E4E0EBD2958AF;
+			remoteInfo = glfw;
+		};
+		170B6C15F6384016A77CD7BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A72307E9C96E4C759BCA75E7;
+			remoteInfo = pathtracer;
+		};
+		1B951C9B79754DB68CF25E73 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 60B172D2FF984E89BBC890A0;
+			remoteInfo = CGL;
+		};
+		3B30276196F74C9FAF02D7D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DA708DBE3C14ACF90645560;
+			remoteInfo = ZERO_CHECK;
+		};
+		759347911F054761AC842E3A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55C0850AFE6E4E0EBD2958AF;
+			remoteInfo = glfw;
+		};
+		AF88A45FC13B474F8D2AA0EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DA708DBE3C14ACF90645560;
+			remoteInfo = ZERO_CHECK;
+		};
+		AFC3C046976648989AA0EA85 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55C0850AFE6E4E0EBD2958AF;
+			remoteInfo = glfw;
+		};
+		C1E439ED20D5498099255A36 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E82CEA452A9B4389AB771B4E;
+			remoteInfo = glew;
+		};
+		C92BF4C0E006477F8F30502E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E82CEA452A9B4389AB771B4E;
+			remoteInfo = glew;
+		};
+		D8DDB3FDA28B4383900E1A04 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E82CEA452A9B4389AB771B4E;
+			remoteInfo = glew;
+		};
+		DA2DCDD9819148E2A5AEB47E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5559DCBA17C4B918BBC0D86 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7F1CC4E487F842CEA1F3967D;
+			remoteInfo = ALL_BUILD;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		012CA68A308442FA913E6666 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = camera.h; path = src/pathtracer/camera.h; sourceTree = SOURCE_ROOT; };
+		043AB6AA49E24CFFBA540B65 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = sphere_drawing.cpp; path = src/util/sphere_drawing.cpp; sourceTree = SOURCE_ROOT; };
+		058F69FF8AE94FE9B7761C86 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = cocoa_time.c; path = CGL/deps/glfw/src/cocoa_time.c; sourceTree = SOURCE_ROOT; };
+		0994C34196A44340BA515702 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = cocoa_platform.h; path = CGL/deps/glfw/src/cocoa_platform.h; sourceTree = SOURCE_ROOT; };
+		09B46ECDE1E4412FBBD3E792 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector3D.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = vector3D.cpp; path = CGL/src/vector3D.cpp; sourceTree = SOURCE_ROOT; };
+		0DF46DADE5434CA89490122C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera_lens.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = camera_lens.cpp; path = src/pathtracer/camera_lens.cpp; sourceTree = SOURCE_ROOT; };
+		0E77C9D6705146ADAD8AE9D7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/complex.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = complex.cpp; path = CGL/src/complex.cpp; sourceTree = SOURCE_ROOT; };
+		0EB558FC818E40A6A9119E89 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector2D.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = vector2D.cpp; path = CGL/src/vector2D.cpp; sourceTree = SOURCE_ROOT; };
+		16A70B9BD52C4584A104ACAC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = polymesh_info.cpp; path = src/scene/collada/polymesh_info.cpp; sourceTree = SOURCE_ROOT; };
+		16F7DBC42CC64FE697338220 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada_info.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = collada_info.h; path = src/scene/collada/collada_info.h; sourceTree = SOURCE_ROOT; };
+		18DF13CDB2434485896D0BC0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sphere_drawing.h; path = src/util/sphere_drawing.h; sourceTree = SOURCE_ROOT; };
+		1A364A5A2F8C43E8B7FD9C6B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = cocoa_joystick.h; path = CGL/deps/glfw/src/cocoa_joystick.h; sourceTree = SOURCE_ROOT; };
+		1AB7B70CF53F4C7D99443417 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/random_util.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = random_util.h; path = src/util/random_util.h; sourceTree = SOURCE_ROOT; };
+		1BB1A65A5D7742CBB1620257 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = init.c; path = CGL/deps/glfw/src/init.c; sourceTree = SOURCE_ROOT; };
+		1D8F5CCADF594C898BCABA4F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = environment_light.cpp; path = src/scene/environment_light.cpp; sourceTree = SOURCE_ROOT; };
+		1F22C1D8C70E42CE855DAFE9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_window.m; path = CGL/deps/glfw/src/cocoa_window.m; sourceTree = SOURCE_ROOT; };
+		20CECE6CA2FE4AD9B5A030EF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/draw_style.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = draw_style.h; path = src/scene/gl_scene/draw_style.h; sourceTree = SOURCE_ROOT; };
+		223AC283A6E044ACB8931DF9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = light_info.cpp; path = src/scene/collada/light_info.cpp; sourceTree = SOURCE_ROOT; };
+		267ACFAFF57F4A6FAAEDE176 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh_view.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = mesh_view.h; path = src/scene/gl_scene/mesh_view.h; sourceTree = SOURCE_ROOT; };
+		2C4BAAFF143442BABB832F49 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/scene.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = scene.h; path = src/scene/scene.h; sourceTree = SOURCE_ROOT; };
+		31385E61A2BB465C9F682CAF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector4D.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = vector4D.cpp; path = CGL/src/vector4D.cpp; sourceTree = SOURCE_ROOT; };
+		31765AE4878A4FD0845F867C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = lodepng.h; path = src/util/lodepng.h; sourceTree = SOURCE_ROOT; };
+		3558049316DC4E4EB643C007 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = window.c; path = CGL/deps/glfw/src/window.c; sourceTree = SOURCE_ROOT; };
+		3A0DF7ED0F1240289128710B /* CGL */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libCGL.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		42D6E9F1907E4CC79C393614 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = glfw3native.h; path = CGL/deps/glfw/include/GLFW/glfw3native.h; sourceTree = SOURCE_ROOT; };
+		435E327412DD44259ABF88FF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sphere.h; path = src/scene/gl_scene/sphere.h; sourceTree = SOURCE_ROOT; };
+		43F1DB6A8E4B4B1CB5739BB3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CGL/deps/glfw/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		43F50C108F2147BABC1200C9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = raytraced_renderer.cpp; path = src/pathtracer/raytraced_renderer.cpp; sourceTree = SOURCE_ROOT; };
+		43FECE03F52B4002A759D41E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/ray.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = ray.h; path = src/pathtracer/ray.h; sourceTree = SOURCE_ROOT; };
+		446344891299401EA250E017 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = meshEdit.h; path = src/application/meshEdit.h; sourceTree = SOURCE_ROOT; };
+		4667129D67C346FC83B2262E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/environment_light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = environment_light.h; path = src/scene/gl_scene/environment_light.h; sourceTree = SOURCE_ROOT; };
+		4701C5E9756C439A8BB61163 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CGL/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		4B50AEFE1C5B43508E621298 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/intersection.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = intersection.h; path = src/pathtracer/intersection.h; sourceTree = SOURCE_ROOT; };
+		4CA54A779B8B4F7F940D9232 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = sampler.cpp; path = src/pathtracer/sampler.cpp; sourceTree = SOURCE_ROOT; };
+		4CC2911B417B4D309DA6B677 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = mesh.h; path = src/scene/gl_scene/mesh.h; sourceTree = SOURCE_ROOT; };
+		4D75A34CE8924CDFB0EE910B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/path.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = path.cpp; path = CGL/src/path.cpp; sourceTree = SOURCE_ROOT; };
+		513E291AD68B4DFBA37CB765 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/main.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = main.cpp; path = src/application/main.cpp; sourceTree = SOURCE_ROOT; };
+		51547AA574CC488EB1970DE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/spot_light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = spot_light.h; path = src/scene/gl_scene/spot_light.h; sourceTree = SOURCE_ROOT; };
+		53F7140A5B374F3888DA1DE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix3x3.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = matrix3x3.cpp; path = CGL/src/matrix3x3.cpp; sourceTree = SOURCE_ROOT; };
+		55F3AB1317F14075887D243E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/ambient_light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = ambient_light.h; path = src/scene/gl_scene/ambient_light.h; sourceTree = SOURCE_ROOT; };
+		5690EC1E5D244441B584AB5A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = material_info.h; path = src/scene/collada/material_info.h; sourceTree = SOURCE_ROOT; };
+		5C299EA1CAEA4BC89F556386 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/point_light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = point_light.h; path = src/scene/gl_scene/point_light.h; sourceTree = SOURCE_ROOT; };
+		666D3AF73E8E4A7790F04CF2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sampler.h; path = src/pathtracer/sampler.h; sourceTree = SOURCE_ROOT; };
+		6729CF99DD7F43029BC84F65 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = nsgl_context.m; path = CGL/deps/glfw/src/nsgl_context.m; sourceTree = SOURCE_ROOT; };
+		67BBD28EF17743128235CB9A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CGL/deps/glew/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		6AE5F160EC7F405C8AE7B9AC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sphere_info.h; path = src/scene/collada/sphere_info.h; sourceTree = SOURCE_ROOT; };
+		6B4736CEE08B433782307438 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = sphere.cpp; path = src/scene/gl_scene/sphere.cpp; sourceTree = SOURCE_ROOT; };
+		6C92413EEA0C4603A233E07B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = scene.h; path = src/scene/gl_scene/scene.h; sourceTree = SOURCE_ROOT; };
+		6D818951D5F748D2B2C78F9A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bbox.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = bbox.h; path = src/scene/bbox.h; sourceTree = SOURCE_ROOT; };
+		6EB401147A8745919AB4E2DC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = nsgl_context.h; path = CGL/deps/glfw/src/nsgl_context.h; sourceTree = SOURCE_ROOT; };
+		739F41DC530544CD832AE9FB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/work_queue.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = work_queue.h; path = src/util/work_queue.h; sourceTree = SOURCE_ROOT; };
+		7856AF3200B946DEA5B0D90E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/visualinfo.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = visualinfo.c; path = CGL/deps/glew/src/visualinfo.c; sourceTree = SOURCE_ROOT; };
+		785A46154C934F7B974F3F55 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/advanced_bsdf.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = advanced_bsdf.cpp; path = src/pathtracer/advanced_bsdf.cpp; sourceTree = SOURCE_ROOT; };
+		7CA9EA8C7E6C4BC3BC935D72 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/base64.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = base64.cpp; path = CGL/src/base64.cpp; sourceTree = SOURCE_ROOT; };
+		7D74981DA79F46C08EA931F0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_init.m; path = CGL/deps/glfw/src/cocoa_init.m; sourceTree = SOURCE_ROOT; };
+		7F3F8588214A4B02B701C4EE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/renderer.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = renderer.h; path = src/application/renderer.h; sourceTree = SOURCE_ROOT; };
+		7F6EB36972C94C96A59C94AB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = collada.h; path = src/scene/collada/collada.h; sourceTree = SOURCE_ROOT; };
+		7F92CD03DCC349ADA2337A49 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = mappings.h; path = CGL/deps/glfw/src/mappings.h; sourceTree = SOURCE_ROOT; };
+		808FD2EC3AB5489C9900A95A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = collada.cpp; path = src/scene/collada/collada.cpp; sourceTree = SOURCE_ROOT; };
+		810F75EE921440368E0EFAC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/viewer.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = viewer.cpp; path = CGL/src/viewer.cpp; sourceTree = SOURCE_ROOT; };
+		869BA724BDDA4FF8BB2F2B48 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = internal.h; path = CGL/deps/glfw/src/internal.h; sourceTree = SOURCE_ROOT; };
+		88899A32B9B844BAB0590DFD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glewinfo.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = glewinfo.c; path = CGL/deps/glew/src/glewinfo.c; sourceTree = SOURCE_ROOT; };
+		89D38EA57CA140C8A9493C28 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = sphere_info.cpp; path = src/scene/collada/sphere_info.cpp; sourceTree = SOURCE_ROOT; };
+		8C5888AE952D4CC0AA4A53AD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = camera_info.cpp; path = src/scene/collada/camera_info.cpp; sourceTree = SOURCE_ROOT; };
+		8D5D2D88396A4EF0A9B58854 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		9276B2EF3A434F40906A65EB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/directional_light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = directional_light.h; path = src/scene/gl_scene/directional_light.h; sourceTree = SOURCE_ROOT; };
+		92BE1990A2CF41BC90BB7A9B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/bsdf.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = bsdf.h; path = src/pathtracer/bsdf.h; sourceTree = SOURCE_ROOT; };
+		989C0719397D495FBB2A4BC0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glew.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = glew.c; path = CGL/deps/glew/src/glew.c; sourceTree = SOURCE_ROOT; };
+		99EFC07B3FE8463E948006BB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = halfEdgeMesh.h; path = src/util/halfEdgeMesh.h; sourceTree = SOURCE_ROOT; };
+		9AC340622E4A490CBA2504E4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix4x4.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = matrix4x4.cpp; path = CGL/src/matrix4x4.cpp; sourceTree = SOURCE_ROOT; };
+		9C3884A5ECDF40B28899B673 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = application.h; path = src/application/application.h; sourceTree = SOURCE_ROOT; };
+		9D2A8F880EAF44A793687DEA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdtext.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = osdtext.cpp; path = CGL/src/osdtext.cpp; sourceTree = SOURCE_ROOT; };
+		9D8A912D4EAB4B459384F08F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/area_light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = area_light.h; path = src/scene/gl_scene/area_light.h; sourceTree = SOURCE_ROOT; };
+		9DA0C46F6536479D95FE4355 /* pathtracer */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = pathtracer; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DE5EDA5F9394A049F9A5B33 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = camera_info.h; path = src/scene/collada/camera_info.h; sourceTree = SOURCE_ROOT; };
+		9F76D896738347FC95F18147 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = egl_context.c; path = CGL/deps/glfw/src/egl_context.c; sourceTree = SOURCE_ROOT; };
+		A177221773B24B048C766277 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = osmesa_context.c; path = CGL/deps/glfw/src/osmesa_context.c; sourceTree = SOURCE_ROOT; };
+		A4302FEDC07B4CAB9C0F9926 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/pathtracer.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = pathtracer.h; path = src/pathtracer/pathtracer.h; sourceTree = SOURCE_ROOT; };
+		A46E4D11A9434C9DA59FF3BF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = scene.cpp; path = src/scene/gl_scene/scene.cpp; sourceTree = SOURCE_ROOT; };
+		A4E1C51551DF4908BEE30B25 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/lodepng.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = lodepng.cpp; path = CGL/src/lodepng.cpp; sourceTree = SOURCE_ROOT; };
+		A637375316BD44EDAB3E0D4E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/spectrum.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = spectrum.cpp; path = CGL/src/spectrum.cpp; sourceTree = SOURCE_ROOT; };
+		A8E679D9B4CA472DB2D7443D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bvh.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = bvh.h; path = src/scene/bvh.h; sourceTree = SOURCE_ROOT; };
+		B2389C7ABC6141C0BF329A70 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = posix_thread.c; path = CGL/deps/glfw/src/posix_thread.c; sourceTree = SOURCE_ROOT; };
+		B2DAF785B3A241CC922ACE76 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = context.c; path = CGL/deps/glfw/src/context.c; sourceTree = SOURCE_ROOT; };
+		B3BBA801014348A69E066F19 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/color.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = color.cpp; path = CGL/src/color.cpp; sourceTree = SOURCE_ROOT; };
+		B9180EE960434C60B7A4533F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/mutablePriorityQueue.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = mutablePriorityQueue.h; path = src/util/mutablePriorityQueue.h; sourceTree = SOURCE_ROOT; };
+		B9E43BC238A14BCDBF2421E9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_joystick.m; path = CGL/deps/glfw/src/cocoa_joystick.m; sourceTree = SOURCE_ROOT; };
+		BBE18695C2C34291B7D2C656 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = glfw3.h; path = CGL/deps/glfw/include/GLFW/glfw3.h; sourceTree = SOURCE_ROOT; };
+		BE9648278C5E456FB983DF18 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = egl_context.h; path = CGL/deps/glfw/src/egl_context.h; sourceTree = SOURCE_ROOT; };
+		C33091CDB74D40509DCE564C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = object.cpp; path = src/scene/object.cpp; sourceTree = SOURCE_ROOT; };
+		C37A6C53ABCF4AC0865915BE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = light.h; path = src/scene/light.h; sourceTree = SOURCE_ROOT; };
+		C815964A61B64E24841EC713 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = osmesa_context.h; path = CGL/deps/glfw/src/osmesa_context.h; sourceTree = SOURCE_ROOT; };
+		C97CFCA8B6EA4AC480A5D75B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = mesh.cpp; path = src/scene/gl_scene/mesh.cpp; sourceTree = SOURCE_ROOT; };
+		C97F4A74FB6E48F99A2C501C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; name = cocoa_monitor.m; path = CGL/deps/glfw/src/cocoa_monitor.m; sourceTree = SOURCE_ROOT; };
+		CBA19A5E393A4301BF848127 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/material.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = material.h; path = src/scene/gl_scene/material.h; sourceTree = SOURCE_ROOT; };
+		CD509E018CB346F883759278 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = application.cpp; path = src/application/application.cpp; sourceTree = SOURCE_ROOT; };
+		D0BB0CA206944E799684EC89 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = environment_light.h; path = src/scene/environment_light.h; sourceTree = SOURCE_ROOT; };
+		D3C8FA9F9E9A4B1DA1076AFC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdfont.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = osdfont.cpp; path = CGL/src/osdfont.cpp; sourceTree = SOURCE_ROOT; };
+		D7555754B7674618AE1BBD7C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = object.h; path = src/scene/object.h; sourceTree = SOURCE_ROOT; };
+		D782F89572254558B8C793F5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = material_info.cpp; path = src/scene/collada/material_info.cpp; sourceTree = SOURCE_ROOT; };
+		DBFC60C6CC804D72BF27FC42 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = raytraced_renderer.h; path = src/pathtracer/raytraced_renderer.h; sourceTree = SOURCE_ROOT; };
+		DC92831084F346788BD27FF5 /* glew */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libglew.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEBAA8CA3E5C4773901BD831 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = light_info.h; path = src/scene/collada/light_info.h; sourceTree = SOURCE_ROOT; };
+		E104B586836C46A5B4EB5DC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = polymesh_info.h; path = src/scene/collada/polymesh_info.h; sourceTree = SOURCE_ROOT; };
+		E50C9984B32A49EC9BD26A2E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = glfw_config.h; path = xcode/CGL/deps/glfw/src/glfw_config.h; sourceTree = SOURCE_ROOT; };
+		E758F1BF0ADA40F687F0E38F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = meshEdit.cpp; path = src/application/meshEdit.cpp; sourceTree = SOURCE_ROOT; };
+		E8EB41BA04BB4337B65A2F42 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/quaternion.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = quaternion.cpp; path = CGL/src/quaternion.cpp; sourceTree = SOURCE_ROOT; };
+		E92FC53EFC76495E98F3668C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = monitor.c; path = CGL/deps/glfw/src/monitor.c; sourceTree = SOURCE_ROOT; };
+		E97C2EA59A714A1899E7FCE1 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = input.c; path = CGL/deps/glfw/src/input.c; sourceTree = SOURCE_ROOT; };
+		EA08262D06AF48A999D937C8 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/primitive.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = primitive.h; path = src/scene/primitive.h; sourceTree = SOURCE_ROOT; };
+		ECF88F708C46414DBAA46BF3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CGL/deps/glfw/src/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		EEC2A2F590E24504B7C3F282 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = halfEdgeMesh.cpp; path = src/util/halfEdgeMesh.cpp; sourceTree = SOURCE_ROOT; };
+		F124146BF11A42238B314113 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/tinyxml2.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = tinyxml2.cpp; path = CGL/src/tinyxml2.cpp; sourceTree = SOURCE_ROOT; };
+		F1C979CFCF1B432997751A62 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/sphere.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sphere.h; path = src/scene/sphere.h; sourceTree = SOURCE_ROOT; };
+		F2C6657B0B7A4149AB01845E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = lodepng.cpp; path = src/util/lodepng.cpp; sourceTree = SOURCE_ROOT; };
+		F3C6DDDA9BB341898F12CCE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		F4523DD328F24F8BA1B9C7FF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/triangle.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = triangle.h; path = src/scene/triangle.h; sourceTree = SOURCE_ROOT; };
+		F4CEF9023BC24495BFE28707 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/aggregate.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = aggregate.h; path = src/scene/aggregate.h; sourceTree = SOURCE_ROOT; };
+		F54E450ABCE3412BB1AC8035 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = posix_thread.h; path = CGL/deps/glfw/src/posix_thread.h; sourceTree = SOURCE_ROOT; };
+		F575EC9394DE4A6E82FA0710 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = vulkan.c; path = CGL/deps/glfw/src/vulkan.c; sourceTree = SOURCE_ROOT; };
+		FA4E8BD3C1CE4A60AE721FC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/image.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = image.h; path = src/util/image.h; sourceTree = SOURCE_ROOT; };
+		FA8FA19340384C669F64A225 /* glfw */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libglfw3.a; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0614133003DA45DE9850950D /* GLFW3 */ = {
+			isa = PBXGroup;
+			children = (
+				5CEA07E1628A421893E39059 /* uninstall */,
+				DADAFB9177B942C690EC1028 /* glfw */,
+			);
+			name = GLFW3;
+			sourceTree = "<group>";
+		};
+		0FC2F2C6C5674FBEA41D9C13 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				989C0719397D495FBB2A4BC0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glew.c */,
+				88899A32B9B844BAB0590DFD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glewinfo.c */,
+				7856AF3200B946DEA5B0D90E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/visualinfo.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		127E572A76CB44E3BDCF2D73 /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				BBE18695C2C34291B7D2C656 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3.h */,
+				42D6E9F1907E4CC79C393614 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include/GLFW/glfw3native.h */,
+				1A364A5A2F8C43E8B7FD9C6B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.h */,
+				0994C34196A44340BA515702 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_platform.h */,
+				BE9648278C5E456FB983DF18 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.h */,
+				869BA724BDDA4FF8BB2F2B48 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/internal.h */,
+				7F92CD03DCC349ADA2337A49 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/mappings.h */,
+				6EB401147A8745919AB4E2DC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.h */,
+				C815964A61B64E24841EC713 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.h */,
+				F54E450ABCE3412BB1AC8035 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.h */,
+				E50C9984B32A49EC9BD26A2E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/glfw_config.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		1FE61FD4E688485785D163D9 = {
+			isa = PBXGroup;
+			children = (
+				F65D42690EEC423BA0A73C8F /* pathtracer */,
+				F198DB6B858D46E097A04C74 /* ALL_BUILD */,
+				E4B17AD547DA49EDAC483900 /* CGL */,
+				E9C1411956244A339AE79B75 /* glew */,
+				0614133003DA45DE9850950D /* GLFW3 */,
+				C9B2F862304447CF8DDBEE2A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		24902C51C75B48C4AFDD0A4E /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				7CA9EA8C7E6C4BC3BC935D72 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/base64.cpp */,
+				B3BBA801014348A69E066F19 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/color.cpp */,
+				0E77C9D6705146ADAD8AE9D7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/complex.cpp */,
+				A4E1C51551DF4908BEE30B25 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/lodepng.cpp */,
+				53F7140A5B374F3888DA1DE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix3x3.cpp */,
+				9AC340622E4A490CBA2504E4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix4x4.cpp */,
+				D3C8FA9F9E9A4B1DA1076AFC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdfont.cpp */,
+				9D2A8F880EAF44A793687DEA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdtext.cpp */,
+				4D75A34CE8924CDFB0EE910B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/path.cpp */,
+				E8EB41BA04BB4337B65A2F42 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/quaternion.cpp */,
+				A637375316BD44EDAB3E0D4E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/spectrum.cpp */,
+				F124146BF11A42238B314113 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/tinyxml2.cpp */,
+				0EB558FC818E40A6A9119E89 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector2D.cpp */,
+				09B46ECDE1E4412FBBD3E792 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector3D.cpp */,
+				31385E61A2BB465C9F682CAF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector4D.cpp */,
+				810F75EE921440368E0EFAC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/viewer.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		30FE590829694F54BEB8765B /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				CD509E018CB346F883759278 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.cpp */,
+				513E291AD68B4DFBA37CB765 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/main.cpp */,
+				E758F1BF0ADA40F687F0E38F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.cpp */,
+				785A46154C934F7B974F3F55 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/advanced_bsdf.cpp */,
+				0DF46DADE5434CA89490122C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera_lens.cpp */,
+				43F50C108F2147BABC1200C9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.cpp */,
+				4CA54A779B8B4F7F940D9232 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.cpp */,
+				8C5888AE952D4CC0AA4A53AD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.cpp */,
+				808FD2EC3AB5489C9900A95A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.cpp */,
+				223AC283A6E044ACB8931DF9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.cpp */,
+				D782F89572254558B8C793F5 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.cpp */,
+				16A70B9BD52C4584A104ACAC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.cpp */,
+				89D38EA57CA140C8A9493C28 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.cpp */,
+				1D8F5CCADF594C898BCABA4F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.cpp */,
+				C97CFCA8B6EA4AC480A5D75B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.cpp */,
+				A46E4D11A9434C9DA59FF3BF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.cpp */,
+				6B4736CEE08B433782307438 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.cpp */,
+				C33091CDB74D40509DCE564C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.cpp */,
+				EEC2A2F590E24504B7C3F282 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.cpp */,
+				F2C6657B0B7A4149AB01845E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.cpp */,
+				043AB6AA49E24CFFBA540B65 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		353F90D21CD740FC80D51F16 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		4606D37061324D24BD0548B6 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		5CEA07E1628A421893E39059 /* uninstall */ = {
+			isa = PBXGroup;
+			children = (
+				4606D37061324D24BD0548B6 /* CMake Rules */,
+				43F1DB6A8E4B4B1CB5739BB3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/CMakeLists.txt */,
+			);
+			name = uninstall;
+			sourceTree = "<group>";
+		};
+		B0DEF5FBCBDF43BDA24E5028 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				7D74981DA79F46C08EA931F0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */,
+				B9E43BC238A14BCDBF2421E9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */,
+				C97F4A74FB6E48F99A2C501C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */,
+				058F69FF8AE94FE9B7761C86 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */,
+				1F22C1D8C70E42CE855DAFE9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */,
+				B2DAF785B3A241CC922ACE76 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */,
+				9F76D896738347FC95F18147 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */,
+				1BB1A65A5D7742CBB1620257 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */,
+				E97C2EA59A714A1899E7FCE1 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */,
+				E92FC53EFC76495E98F3668C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */,
+				6729CF99DD7F43029BC84F65 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */,
+				A177221773B24B048C766277 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */,
+				B2389C7ABC6141C0BF329A70 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */,
+				F575EC9394DE4A6E82FA0710 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */,
+				3558049316DC4E4EB643C007 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		C33B60684ECD4F02B3E95AFD /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				9C3884A5ECDF40B28899B673 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.h */,
+				446344891299401EA250E017 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.h */,
+				7F3F8588214A4B02B701C4EE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/renderer.h */,
+				92BE1990A2CF41BC90BB7A9B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/bsdf.h */,
+				012CA68A308442FA913E6666 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera.h */,
+				4B50AEFE1C5B43508E621298 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/intersection.h */,
+				A4302FEDC07B4CAB9C0F9926 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/pathtracer.h */,
+				43FECE03F52B4002A759D41E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/ray.h */,
+				DBFC60C6CC804D72BF27FC42 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.h */,
+				666D3AF73E8E4A7790F04CF2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.h */,
+				F4CEF9023BC24495BFE28707 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/aggregate.h */,
+				6D818951D5F748D2B2C78F9A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bbox.h */,
+				A8E679D9B4CA472DB2D7443D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/bvh.h */,
+				9DE5EDA5F9394A049F9A5B33 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.h */,
+				7F6EB36972C94C96A59C94AB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.h */,
+				16F7DBC42CC64FE697338220 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada_info.h */,
+				DEBAA8CA3E5C4773901BD831 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.h */,
+				5690EC1E5D244441B584AB5A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.h */,
+				E104B586836C46A5B4EB5DC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.h */,
+				6AE5F160EC7F405C8AE7B9AC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.h */,
+				D0BB0CA206944E799684EC89 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.h */,
+				55F3AB1317F14075887D243E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/ambient_light.h */,
+				9D8A912D4EAB4B459384F08F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/area_light.h */,
+				9276B2EF3A434F40906A65EB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/directional_light.h */,
+				20CECE6CA2FE4AD9B5A030EF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/draw_style.h */,
+				4667129D67C346FC83B2262E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/environment_light.h */,
+				CBA19A5E393A4301BF848127 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/material.h */,
+				4CC2911B417B4D309DA6B677 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.h */,
+				267ACFAFF57F4A6FAAEDE176 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh_view.h */,
+				5C299EA1CAEA4BC89F556386 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/point_light.h */,
+				6C92413EEA0C4603A233E07B /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.h */,
+				435E327412DD44259ABF88FF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.h */,
+				51547AA574CC488EB1970DE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/spot_light.h */,
+				C37A6C53ABCF4AC0865915BE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/light.h */,
+				D7555754B7674618AE1BBD7C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.h */,
+				EA08262D06AF48A999D937C8 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/primitive.h */,
+				2C4BAAFF143442BABB832F49 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/scene.h */,
+				F1C979CFCF1B432997751A62 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/sphere.h */,
+				F4523DD328F24F8BA1B9C7FF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/triangle.h */,
+				99EFC07B3FE8463E948006BB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.h */,
+				FA4E8BD3C1CE4A60AE721FC2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/image.h */,
+				31765AE4878A4FD0845F867C /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.h */,
+				B9180EE960434C60B7A4533F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/mutablePriorityQueue.h */,
+				1AB7B70CF53F4C7D99443417 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/random_util.h */,
+				18DF13CDB2434485896D0BC0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.h */,
+				739F41DC530544CD832AE9FB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/work_queue.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		C9B2F862304447CF8DDBEE2A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A0DF7ED0F1240289128710B /* CGL */,
+				DC92831084F346788BD27FF5 /* glew */,
+				FA8FA19340384C669F64A225 /* glfw */,
+				9DA0C46F6536479D95FE4355 /* pathtracer */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DADAFB9177B942C690EC1028 /* glfw */ = {
+			isa = PBXGroup;
+			children = (
+				127E572A76CB44E3BDCF2D73 /* Header Files */,
+				B0DEF5FBCBDF43BDA24E5028 /* Source Files */,
+				ECF88F708C46414DBAA46BF3 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/CMakeLists.txt */,
+			);
+			name = glfw;
+			sourceTree = "<group>";
+		};
+		E4B17AD547DA49EDAC483900 /* CGL */ = {
+			isa = PBXGroup;
+			children = (
+				24902C51C75B48C4AFDD0A4E /* Source Files */,
+				4701C5E9756C439A8BB61163 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/CMakeLists.txt */,
+			);
+			name = CGL;
+			sourceTree = "<group>";
+		};
+		E9C1411956244A339AE79B75 /* glew */ = {
+			isa = PBXGroup;
+			children = (
+				0FC2F2C6C5674FBEA41D9C13 /* Source Files */,
+				67BBD28EF17743128235CB9A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/CMakeLists.txt */,
+			);
+			name = glew;
+			sourceTree = "<group>";
+		};
+		F198DB6B858D46E097A04C74 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				353F90D21CD740FC80D51F16 /* CMake Rules */,
+				F3C6DDDA9BB341898F12CCE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		F65D42690EEC423BA0A73C8F /* pathtracer */ = {
+			isa = PBXGroup;
+			children = (
+				30FE590829694F54BEB8765B /* Source Files */,
+				C33B60684ECD4F02B3E95AFD /* Header Files */,
+				8D5D2D88396A4EF0A9B58854 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CMakeLists.txt */,
+			);
+			name = pathtracer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		55C0850AFE6E4E0EBD2958AF /* glfw */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9B7BE578CDA041CD9B022FD6 /* Build configuration list for PBXNativeTarget "glfw" */;
+			buildPhases = (
+				BA0D9F01E8964A309DF4F67B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = glfw;
+			productName = glfw;
+			productReference = FA8FA19340384C669F64A225 /* glfw */;
+			productType = "com.apple.product-type.library.static";
+		};
+		60B172D2FF984E89BBC890A0 /* CGL */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0864B97FC0194796BB1E5F30 /* Build configuration list for PBXNativeTarget "CGL" */;
+			buildPhases = (
+				4656C63CF76B48FAAB900725 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5B8AB9B9A6FF411A9937AD0A /* PBXTargetDependency */,
+				C65A0CBF926849FBA70C7461 /* PBXTargetDependency */,
+			);
+			name = CGL;
+			productName = CGL;
+			productReference = 3A0DF7ED0F1240289128710B /* CGL */;
+			productType = "com.apple.product-type.library.static";
+		};
+		A72307E9C96E4C759BCA75E7 /* pathtracer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1915FD356DA4B23AE7AFF67 /* Build configuration list for PBXNativeTarget "pathtracer" */;
+			buildPhases = (
+				5059928F775947C9B5CC6B85 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A8566ECBFFC4C629E37C50E /* PBXTargetDependency */,
+				8593E141D9E74F7380F4EA10 /* PBXTargetDependency */,
+				8E3C06AB31D2488A9A29AC59 /* PBXTargetDependency */,
+				8FEF3A84B03D4510BC768D4F /* PBXTargetDependency */,
+			);
+			name = pathtracer;
+			productName = pathtracer;
+			productReference = 9DA0C46F6536479D95FE4355 /* pathtracer */;
+			productType = "com.apple.product-type.tool";
+		};
+		E82CEA452A9B4389AB771B4E /* glew */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1E8CF0A2981C40B9B0044E9A /* Build configuration list for PBXNativeTarget "glew" */;
+			buildPhases = (
+				D0DFF4DD2E6E4C94B134707B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = glew;
+			productName = glew;
+			productReference = DC92831084F346788BD27FF5 /* glew */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E5559DCBA17C4B918BBC0D86 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1130;
+			};
+			buildConfigurationList = FCFCA9DD6D2E4EE8B5EBE852 /* Build configuration list for PBXProject "Assignment3" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				51207218C83D41D09FC37A20 /* Debug */,
+				5FED28F28C164DCE9C3DAB2B /* Release */,
+				E6F933A1CA5B49309D4118C5 /* MinSizeRel */,
+				88F1B25F908645688DD7C6D8 /* RelWithDebInfo */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 1FE61FD4E688485785D163D9;
+			projectDirPath = ../;
+			projectRoot = "";
+			targets = (
+				7F1CC4E487F842CEA1F3967D /* ALL_BUILD */,
+				60B172D2FF984E89BBC890A0 /* CGL */,
+				7DA708DBE3C14ACF90645560 /* ZERO_CHECK */,
+				E82CEA452A9B4389AB771B4E /* glew */,
+				55C0850AFE6E4E0EBD2958AF /* glfw */,
+				9174EAA4F28D44D79C3361AE /* install */,
+				A72307E9C96E4C759BCA75E7 /* pathtracer */,
+				CF87BEEE41AC421AA5815073 /* uninstall */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		163D448BA8C0476FA8977E52 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		221E0538BB0B43F0983581D3 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		30431E8F88484612A50BDF71 /* CMake Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CMakeScripts/ZERO_CHECK_cmakeRulesBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		313713C02F1E40FA96E8151D /* CMake Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CMakeScripts/ALL_BUILD_cmakeRulesBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		8449425D44A94A4DA0EECE05 /* CMake PostBuild Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake PostBuild Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CMakeScripts/install_postBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		A5A962E3290E422AA0DDBF82 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		BCC3E0A5AB11496A88214AC1 /* CMake Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "CMake Rules";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "make -C /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw -f /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/CMakeScripts/uninstall_cmakeRulesBuildPhase.make$CONFIGURATION OBJDIR=$(basename \"$OBJECT_FILE_DIR_normal\") all";
+			showEnvVarsInLog = 0;
+		};
+		C276C1E7A24D414088136746 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4656C63CF76B48FAAB900725 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45FB5418F1A84464BD8C7853 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/base64.cpp */,
+				361307A4C3B84C3F9156E4AD /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/color.cpp */,
+				C5D1C65C12CC4DBCAAD6087F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/complex.cpp */,
+				7D0873E5AD974F3DBE925475 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/lodepng.cpp */,
+				B89A637203584F419D7CC60A /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix3x3.cpp */,
+				C083AEFBFE8742C4B82543C2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/matrix4x4.cpp */,
+				8DE53927868240DD8C945FE4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdfont.cpp */,
+				0D717FB9139F447284EBD705 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/osdtext.cpp */,
+				8A39C558432E4526B66628EC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/path.cpp */,
+				3E62BC7A8F9B43C7919BB483 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/quaternion.cpp */,
+				341CB5B7D5B2408AA2CD3225 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/spectrum.cpp */,
+				B4AACA6FF3CF4E598E8CE902 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/tinyxml2.cpp */,
+				411C605262EB4F7788BDDCE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector2D.cpp */,
+				CE1C8319D3DD43059A2291DC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector3D.cpp */,
+				E944EA3CA8294DF5B1F9F7C0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/vector4D.cpp */,
+				CC9319C8B0D34C27A12BBCCA /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/src/viewer.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5059928F775947C9B5CC6B85 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				132C3357B401427FA1A66D66 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/application.cpp */,
+				B9C0C0AEA35441088BFC3302 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/main.cpp */,
+				8EA5EB2F259C47B28FF4BDE4 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/application/meshEdit.cpp */,
+				178883E3E1B044BC87BDBFBC /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/advanced_bsdf.cpp */,
+				AD02FEEC6FEC4E288DC66F4D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/camera_lens.cpp */,
+				3262C5694D2246AE9BE483EF /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/raytraced_renderer.cpp */,
+				A56CA09E1B5D4CFBA9692B5D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/pathtracer/sampler.cpp */,
+				4BF1AA551C18476184BBB923 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/camera_info.cpp */,
+				9C8EB986DC5F40F3A23A3404 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/collada.cpp */,
+				18BBA590DC354B9F8483E206 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/light_info.cpp */,
+				43DB18C2CB5A4BDBA5F6E7F7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/material_info.cpp */,
+				9345C182EADD46A093EB5CB7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/polymesh_info.cpp */,
+				4624D194FC9044ECA2BE7E85 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/collada/sphere_info.cpp */,
+				0C06F8F2A9E94678AAB212A1 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/environment_light.cpp */,
+				A34C066649BD468385247A92 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/mesh.cpp */,
+				6946839098834FA7A9FD2E00 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/scene.cpp */,
+				EC09A5D62DCE476E85782CA0 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/gl_scene/sphere.cpp */,
+				77FC267964AB4629A09679E6 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/scene/object.cpp */,
+				3F00F089E2F04614B5172B80 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/halfEdgeMesh.cpp */,
+				2710FB5DD657480BADF1405D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/lodepng.cpp */,
+				7978F796F52F4B8887780EE7 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src/util/sphere_drawing.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA0D9F01E8964A309DF4F67B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FFABAAAC7054846B5BEB2A8 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_init.m */,
+				8513D1010C9C4DCC9D3F938F /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_joystick.m */,
+				F11BFAB5E50C4230A12AA169 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_monitor.m */,
+				7129F1F91568424D9806E145 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_time.c */,
+				CDD6C10C6D1241839CE5260D /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/cocoa_window.m */,
+				EFA12ABCA6844DDF9481CC75 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/context.c */,
+				6838E7D67B9C4E4CB21A25F9 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/egl_context.c */,
+				DF9D413C2A63449997ADD4EE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/init.c */,
+				2F7AB047444A45B2870C9A25 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/input.c */,
+				89A69BF3ACB84CF2AAAE7AFE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/monitor.c */,
+				4AB0C132C6714B46B16666D2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/nsgl_context.m */,
+				8DAC6074080F476E812D24F2 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/osmesa_context.c */,
+				EBDDD80BBC1A4EC28F914D96 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/posix_thread.c */,
+				8BF0DB566A3E40FEA9EA2B1E /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/vulkan.c */,
+				EE2D355CCFBC41D5A2F53819 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src/window.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0DFF4DD2E6E4C94B134707B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC6F00978FF4926926C0ADB /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glew.c */,
+				93C61B2A87FB468C8ADC08AE /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/glewinfo.c */,
+				74FE96C2DDFF4980AC485493 /* /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/src/visualinfo.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2884A5C41BB2456584F01A9E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 55C0850AFE6E4E0EBD2958AF /* glfw */;
+			targetProxy = AFC3C046976648989AA0EA85 /* PBXContainerItemProxy */;
+		};
+		3A8566ECBFFC4C629E37C50E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 60B172D2FF984E89BBC890A0 /* CGL */;
+			targetProxy = 00ADA6F639F547E188C85872 /* PBXContainerItemProxy */;
+		};
+		459EBAE021C347678B907515 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7F1CC4E487F842CEA1F3967D /* ALL_BUILD */;
+			targetProxy = DA2DCDD9819148E2A5AEB47E /* PBXContainerItemProxy */;
+		};
+		5B8AB9B9A6FF411A9937AD0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E82CEA452A9B4389AB771B4E /* glew */;
+			targetProxy = C1E439ED20D5498099255A36 /* PBXContainerItemProxy */;
+		};
+		8593E141D9E74F7380F4EA10 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E82CEA452A9B4389AB771B4E /* glew */;
+			targetProxy = C92BF4C0E006477F8F30502E /* PBXContainerItemProxy */;
+		};
+		8E3C06AB31D2488A9A29AC59 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 55C0850AFE6E4E0EBD2958AF /* glfw */;
+			targetProxy = 167AB90EE7464D8EAAE53772 /* PBXContainerItemProxy */;
+		};
+		8FEF3A84B03D4510BC768D4F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DA708DBE3C14ACF90645560 /* ZERO_CHECK */;
+			targetProxy = AF88A45FC13B474F8D2AA0EA /* PBXContainerItemProxy */;
+		};
+		95F3935973DB4E7C88175754 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A72307E9C96E4C759BCA75E7 /* pathtracer */;
+			targetProxy = 170B6C15F6384016A77CD7BE /* PBXContainerItemProxy */;
+		};
+		AF0088132AF448BDA1454AF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E82CEA452A9B4389AB771B4E /* glew */;
+			targetProxy = D8DDB3FDA28B4383900E1A04 /* PBXContainerItemProxy */;
+		};
+		B991FCC73EAC4C7E8118C78B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 60B172D2FF984E89BBC890A0 /* CGL */;
+			targetProxy = 1B951C9B79754DB68CF25E73 /* PBXContainerItemProxy */;
+		};
+		C65A0CBF926849FBA70C7461 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 55C0850AFE6E4E0EBD2958AF /* glfw */;
+			targetProxy = 759347911F054761AC842E3A /* PBXContainerItemProxy */;
+		};
+		ED72F62484784F5999719FD1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DA708DBE3C14ACF90645560 /* ZERO_CHECK */;
+			targetProxy = 3B30276196F74C9FAF02D7D8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		039B0DD423AA4DC4A1095CBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "   -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		0C8175D5004942BF99945430 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		2045BC052D3647EBA8833D36 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "    -DNDEBUG  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glew;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		252AF195FC674AC69E05B1B1 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "       -DNDEBUG -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		2F69179A2A7D4C8F8BCF93F0 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL",/usr/local/include/freetype2,"/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2        -DNDEBUG  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = CGL;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		339E18A77ED845AAB4CEE040 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL");
+				INSTALL_PATH = "";
+				LD_RUNPATH_SEARCH_PATHS = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				LIBRARY_SEARCH_PATHS = " /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME) /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2     -DNDEBUG  ";
+				OTHER_LDFLAGS = " -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -lpt31 -lpt31 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/Release/libCGL.a /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /usr/local/lib/libfreetype.dylib /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew/Release/libglew.a /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/Release/libglfw3.a  -framework Cocoa -framework IOKit -framework CoreFoundation /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = pathtracer;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		439387512FEF49E691C609AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL",/usr/local/include/freetype2,"/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2     ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = CGL;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		466AE9ACED3F4A6788A08321 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "    -DNDEBUG  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glew;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		558837EEC45142D8984F8B20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/build";
+			};
+			name = Debug;
+		};
+		577BA7D2513B4F69A9489505 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL");
+				INSTALL_PATH = "";
+				LD_RUNPATH_SEARCH_PATHS = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				LIBRARY_SEARCH_PATHS = " /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME) /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2        -DNDEBUG  ";
+				OTHER_LDFLAGS = " -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -lpt31 -lpt31 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/RelWithDebInfo/libCGL.a /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /usr/local/lib/libfreetype.dylib /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew/RelWithDebInfo/libglew.a /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/RelWithDebInfo/libglfw3.a  -framework Cocoa -framework IOKit -framework CoreFoundation /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = pathtracer;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		586B96416FAB4721B05B1982 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL");
+				INSTALL_PATH = "";
+				LD_RUNPATH_SEARCH_PATHS = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				LIBRARY_SEARCH_PATHS = " /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME) /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2     ";
+				OTHER_LDFLAGS = " -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -lpt31 -lpt31 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/Debug/libCGL.a /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /usr/local/lib/libfreetype.dylib /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew/Debug/libglew.a /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/Debug/libglfw3.a  -framework Cocoa -framework IOKit -framework CoreFoundation /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = pathtracer;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		5D5D20ABF13D45469DC08E0B /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		5E156B27C2184722877390D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		5E9872EF2CC54C34959859F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		6DB4E063944640A191025C78 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/build";
+			};
+			name = Release;
+		};
+		767A5C2937A44F1B8ED1638B /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL");
+				INSTALL_PATH = "";
+				LD_RUNPATH_SEARCH_PATHS = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				LIBRARY_SEARCH_PATHS = " /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME) /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/libs/AVX2/x64_apple";
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2     -DNDEBUG  ";
+				OTHER_LDFLAGS = " -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -lpt31 -lpt31 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/MinSizeRel/libCGL.a /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd /usr/local/lib/libfreetype.dylib /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew/MinSizeRel/libglew.a /Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src/MinSizeRel/libglfw3.a  -framework Cocoa -framework IOKit -framework CoreFoundation /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/OpenGL.framework/OpenGL.tbd";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = pathtracer;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		775159E9CC0E459E96277C1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "    ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glew;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		7E1D38FB7AD944FAA3A386FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "    -DNDEBUG -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		83294B33A3AA4228AC6283BF /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		871B6FCC06F44D1C8C02DEAE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		93D14DAC78474CA39B51F4A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL",/usr/local/include/freetype2,"/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2     -DNDEBUG  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = CGL;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		9819EB8FC87C45CF98EA78E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		99A2CA0D5CEC4F098CC8BE65 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/build";
+			};
+			name = MinSizeRel;
+		};
+		9C2CB0F34D7048E1928F39F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		A0F245D9B2A34C268219C3DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Debug;
+		};
+		A25096FDC1DA4F828412B983 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = Release;
+		};
+		A462B5139BFC4E37BCDF7B38 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk;
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/build";
+			};
+			name = RelWithDebInfo;
+		};
+		A548085B0C394E1C89C6FE43 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/include/CGL",/usr/local/include/freetype2,"/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CPLUSPLUSFLAGS = " -D__SOLUTIONS__=50 -std=c++11 -m64      -mavx2     -DNDEBUG  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = CGL;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		A58BD914D9714C28ADF3BCE5 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		B4815EA3F265460AB2D73694 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",_GLFW_USE_CONFIG_H,GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/include","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glfw/src","/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "    -DNDEBUG -fPIC -Wall '-std=c99'  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glfw3;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw/src";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		B60DBE0E89EC460BB414AF6E /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		C229588164B24D9B9F236DD0 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		C6AB90AA34E741DBBBAEE746 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		D8EDCAD765654B44B5C060EE /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GLEW_STATIC);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/CGL/deps/glew/include");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				OTHER_CFLAGS = "       -DNDEBUG  ";
+				OTHER_LIBTOOLFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = glew;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glew";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		E5DC9D70357C4CD885009D18 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = install;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		F50699E00B134801AA3246F5 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = " ";
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = uninstall;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "/Users/ziyezhong/desktop/CS284/p3-2-pathtracer-sp20-ZiyeZhong/xcode/CGL/deps/glfw";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("-Wmost","-Wno-four-char-constants","-Wno-unknown-pragmas","$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0864B97FC0194796BB1E5F30 /* Build configuration list for PBXNativeTarget "CGL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				439387512FEF49E691C609AA /* Debug */,
+				93D14DAC78474CA39B51F4A4 /* Release */,
+				A548085B0C394E1C89C6FE43 /* MinSizeRel */,
+				2F69179A2A7D4C8F8BCF93F0 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1E8CF0A2981C40B9B0044E9A /* Build configuration list for PBXNativeTarget "glew" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				775159E9CC0E459E96277C1B /* Debug */,
+				466AE9ACED3F4A6788A08321 /* Release */,
+				2045BC052D3647EBA8833D36 /* MinSizeRel */,
+				D8EDCAD765654B44B5C060EE /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		489563D99A74404A8AD8DF7D /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E9872EF2CC54C34959859F8 /* Debug */,
+				871B6FCC06F44D1C8C02DEAE /* Release */,
+				83294B33A3AA4228AC6283BF /* MinSizeRel */,
+				A58BD914D9714C28ADF3BCE5 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		984C54D692B74BB69498FDB2 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C8175D5004942BF99945430 /* Debug */,
+				A25096FDC1DA4F828412B983 /* Release */,
+				C229588164B24D9B9F236DD0 /* MinSizeRel */,
+				C6AB90AA34E741DBBBAEE746 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9B7BE578CDA041CD9B022FD6 /* Build configuration list for PBXNativeTarget "glfw" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				039B0DD423AA4DC4A1095CBC /* Debug */,
+				7E1D38FB7AD944FAA3A386FB /* Release */,
+				B4815EA3F265460AB2D73694 /* MinSizeRel */,
+				252AF195FC674AC69E05B1B1 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B3B9C4B61E62493083298C9D /* Build configuration list for PBXAggregateTarget "uninstall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0F245D9B2A34C268219C3DB /* Debug */,
+				9C2CB0F34D7048E1928F39F1 /* Release */,
+				F50699E00B134801AA3246F5 /* MinSizeRel */,
+				5D5D20ABF13D45469DC08E0B /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B96134E6120E4084B7C7A89E /* Build configuration list for PBXAggregateTarget "install" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9819EB8FC87C45CF98EA78E9 /* Debug */,
+				5E156B27C2184722877390D5 /* Release */,
+				B60DBE0E89EC460BB414AF6E /* MinSizeRel */,
+				E5DC9D70357C4CD885009D18 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1915FD356DA4B23AE7AFF67 /* Build configuration list for PBXNativeTarget "pathtracer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				586B96416FAB4721B05B1982 /* Debug */,
+				339E18A77ED845AAB4CEE040 /* Release */,
+				767A5C2937A44F1B8ED1638B /* MinSizeRel */,
+				577BA7D2513B4F69A9489505 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FCFCA9DD6D2E4EE8B5EBE852 /* Build configuration list for PBXProject "Assignment3" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				558837EEC45142D8984F8B20 /* Debug */,
+				6DB4E063944640A191025C78 /* Release */,
+				99A2CA0D5CEC4F098CC8BE65 /* MinSizeRel */,
+				A462B5139BFC4E37BCDF7B38 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E5559DCBA17C4B918BBC0D86 /* Project object */;
+}
